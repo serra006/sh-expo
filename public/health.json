@@ -1,15 +1,15 @@
 {
  "ok": true,
- "checked_at": "2026-12-01 18:02:19",
- "version": "efdbef87013c",
- "count": 93,
+ "checked_at": "2026-12-03 00:56:39",
+ "version": "59e9f0cad307",
+ "count": 94,
  "calendar_count": 8,
- "new_count": 10,
- "removed_count": 12,
+ "new_count": 1,
+ "removed_count": 0,
  "sources": {
   "NECC": 2,
   "SNIEC": 7,
-  "GOV": 56,
+  "GOV": 57,
   "GOV+SNIEC": 10,
   "GOV+NECC": 1,
   "DEV": 17
