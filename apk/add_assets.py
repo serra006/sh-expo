@@ -12,6 +12,10 @@ for it in zin.infolist():
     zout.writestr(it, zin.read(it.filename))
 for dirpath, _, files in os.walk(www):
     for fn in files:
+        # 跳过备份与隐藏文件：曾把 index.html.bak_newtag 一起打进 APK，
+        # 白占 230KB，还会让 assets 里出现两个页面。
+        if fn.startswith(".") or ".bak" in fn:
+            continue
         full = os.path.join(dirpath, fn)
         arc = "assets/www/" + os.path.relpath(full, www).replace(os.sep, "/")
         zout.write(full, arc)
