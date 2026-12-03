@@ -312,6 +312,48 @@ def validate(payload, prev, min_ratio, min_count, max_age_hours):
     return problems
 
 
+# 界面「新」标记的保留天数：条目首次出现后 N 天内打标，之后自动淡出。
+# 这个值随 latest.json 下发（new_tag_days），改窗口不必重新打包 APK。
+NEW_TAG_DAYS = 7
+
+
+def mark_first_seen(events, prev):
+    """给每条活动算「首次出现日期」first_seen，供 App 打「新」标记。
+
+    逐条规则：
+      - 上一版 latest.json 里已有该 id 且带 first_seen → 沿用（不会每天重置）
+      - 上一版有该 id 但没 first_seen → 记为窗口外（本逻辑上线第一天 / 旧数据）
+      - 上一版里没有该 id → 记今天（真正的新条目）
+      - 完全没有上一版（首次发布）→ 全部记为窗口外，避免满屏「新」
+
+    返回新列表，不修改传入的 events —— payload 之后还要写快照，
+    展示字段不该混进源数据。
+    """
+    today = datetime.now(CST).date()
+    legacy = (today - timedelta(days=NEW_TAG_DAYS + 1)).isoformat()  # 一定在窗口外
+    have_prev = bool(prev)
+    prev_seen = {}
+    for e in (prev or {}).get("events") or []:
+        eid = e.get("id")
+        if eid:
+            # 旧版 latest.json 没有 first_seen 时用 legacy 兜底，避免升级日全屏「新」
+            prev_seen[eid] = e.get("first_seen") or legacy
+
+    out = []
+    for e in events:
+        d = dict(e)
+        eid = d.get("id")
+        if eid:
+            if not have_prev:
+                d["first_seen"] = legacy
+            elif eid in prev_seen:
+                d["first_seen"] = prev_seen[eid]
+            else:
+                d["first_seen"] = today.isoformat()
+        out.append(d)
+    return out
+
+
 def build(payload, prev):
     events = payload["events"]
     calendar = payload.get("calendar") or []
@@ -335,11 +377,13 @@ def build(payload, prev):
         "generated_at": stamp(),
         "new_count": len(new_ids),
         "new_ids": new_ids[:100],
+        "new_tag_days": NEW_TAG_DAYS,
         "removed_count": removed,
         "sources": source_counts(events),
         "calendar_count": len(calendar),
         "calendar": calendar,
-        "events": events,
+        # 注入 first_seen 放在 version 算完之后：不参与哈希，否则每天都会变
+        "events": mark_first_seen(events, prev),
     }
     raw = canon(latest)
     manifest = {
@@ -463,6 +507,18 @@ def main():
     print("[OK] version=%s count=%d 新增=%d 移除=%d 变化=%s"
           % (latest["version"], latest["count"], latest["new_count"],
              latest["removed_count"], "是" if changed else "否"))
+    _t = datetime.now(CST).date()
+    _tagged = 0
+    for _e in latest["events"]:
+        _fs = _e.get("first_seen")
+        if _fs:
+            try:
+                _age = (_t - datetime.strptime(_fs, "%Y-%m-%d").date()).days
+            except ValueError:
+                _age = 999
+            if 0 <= _age < NEW_TAG_DAYS:
+                _tagged += 1
+    print("     「新」标记 %d 场（窗口 %d 天）" % (_tagged, NEW_TAG_DAYS))
     print("     manifest %d B / latest %d B" %
           (os.path.getsize(manifest_path), os.path.getsize(latest_path)))
     print("     " + note)
