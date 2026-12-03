@@ -7,11 +7,34 @@
   - 三个 Tab 全部实现：时间轴 / 日历（月视图）/ 关注
   - 提醒、加入系统日历、打开链接通过 JS Bridge 调原生
 """
+import argparse
 import json
 import os
+from datetime import date
 
 BASE = os.path.dirname(os.path.abspath(__file__))
-data = json.load(open(os.path.join(BASE, "..", "data", "events_active.json"), encoding="utf-8"))
+
+_ap = argparse.ArgumentParser(description="生成 APK 内置页面")
+_ap.add_argument("--data", default=None,
+                 help="数据文件；默认 public/latest.json，缺失时回退 data/events_active.json")
+_ap.add_argument("--out", default=None,
+                 help="输出路径；默认 app/src/main/assets/www/index.html")
+_args, _ = _ap.parse_known_args()
+
+# 内置数据优先取「已发布」的 latest.json：它带 version、calendar 和 first_seen（「新」标记）。
+# 退回 events_active.json 只在还没发布过任何数据时发生。
+latest_path = os.path.join(BASE, "..", "public", "latest.json")
+active_path = os.path.join(BASE, "..", "data", "events_active.json")
+if _args.data:
+    data = json.load(open(_args.data, encoding="utf-8"))
+    data_src = _args.data
+elif os.path.exists(latest_path):
+    data = json.load(open(latest_path, encoding="utf-8"))
+    data_src = "public/latest.json"
+else:
+    data = json.load(open(active_path, encoding="utf-8"))
+    data_src = "data/events_active.json"
+
 # 让内置数据带上当前发布版本：首次启动时 manifest 版本一致，就不必重下 140KB，
 # 也不会弹一条「数据已更新」的无效横幅。只有线上真的变了才提示。
 mf_path = os.path.join(BASE, "..", "public", "manifest.json")
@@ -154,6 +177,8 @@ main::-webkit-scrollbar{display:none}
 .tag{font-size:10.5px;padding:2px 6px;border-radius:5px;background:var(--surface2);
   color:var(--muted);white-space:nowrap}
 .tag.feat{background:var(--warn-dim);color:var(--warn);font-weight:500}
+/* 「新」：首次出现 7 天内显示，红底实心，比「重磅」橙标更抓眼 */
+.tag.new{background:#F07178;color:#180C0E;font-weight:700;letter-spacing:.5px}
 .tag.topic{background:rgba(167,139,250,.14);color:var(--purple)}
 .tag.live{background:var(--accent-dim);color:var(--accent)}
 .tag.fav{background:rgba(45,212,167,.10);color:var(--accent)}
@@ -340,6 +365,15 @@ const days = s => Math.round((pd(s) - today) / 86400000);
 const byId = id => EVENTS.find(e => e.id === id);
 const esc = s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 
+/* 「新」标记：条目首次出现后 N 天内显示。N 由 latest.json 的 new_tag_days 下发，
+   默认 7 天；窗口过期后自动消失，不需要重新下载数据。 */
+function isNew(e){
+  if (!e || !e.first_seen) return false;
+  const win = Number(DATA.new_tag_days) || 7;
+  const age = -days(e.first_seen);   // 距今过了几天
+  return age >= 0 && age < win;
+}
+
 /* ---------- 原生桥（浏览器里打开时优雅降级） ---------- */
 const NA = (window.SHExpo && window.SHExpo.isApp) ? window.SHExpo : null;
 const IS_APP = !!NA;
@@ -476,6 +510,7 @@ function cardHTML(e){
     <div class="cardbody">
       <div class="name">${e.featured?'<i class="fbar"></i>':""}${esc(e.name)}</div>
       <div class="meta">
+        ${isNew(e) ? '<span class="tag new">新</span>' : ""}
         <span><b>${esc(e.venue_short)}</b>${e.district ? " · " + esc(e.district) : ""}</span>
         ${e.end !== e.start ? `<span>至 ${e.end.slice(5).replace("-","/")}</span>` : ""}
         ${e.featured ? `<span class="tag feat">${esc(e.featured_tag || "重磅")}</span>` : ""}
@@ -1289,8 +1324,22 @@ bootSync();
 </html>
 """
 
-out = os.path.join(BASE, "app", "src", "main", "assets", "www", "index.html")
-os.makedirs(os.path.dirname(out), exist_ok=True)
+out = _args.out or os.path.join(BASE, "app", "src", "main", "assets", "www", "index.html")
+os.makedirs(os.path.dirname(os.path.abspath(out)), exist_ok=True)
 with open(out, "w", encoding="utf-8") as f:
     f.write(HTML.replace("__DATA__", PAYLOAD))
-print("index.html %.1f KB, %d events" % (os.path.getsize(out) / 1024.0, data["count"]))
+
+
+def _age_days(s):
+    try:
+        y, m, d = [int(x) for x in str(s).split("-")]
+        return (date.today() - date(y, m, d)).days
+    except Exception:
+        return 10 ** 6
+
+
+_win = int(data.get("new_tag_days") or 7)
+_fresh = sum(1 for e in data.get("events", [])
+             if e.get("first_seen") and 0 <= _age_days(e["first_seen"]) < _win)
+print("index.html %.1f KB, %d events, 「新」标记 %d 场（窗口 %d 天）, 数据源 %s"
+      % (os.path.getsize(out) / 1024.0, data["count"], _fresh, _win, data_src))
