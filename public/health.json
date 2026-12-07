@@ -1,18 +1,18 @@
 {
  "ok": true,
- "checked_at": "2026-12-07 09:20:32",
- "version": "05344f22fd1e",
- "count": 79,
+ "checked_at": "2026-12-07 10:44:46",
+ "version": "3be77e8717d3",
+ "count": 78,
  "calendar_count": 8,
- "new_count": 6,
- "removed_count": 21,
+ "new_count": 0,
+ "removed_count": 1,
  "sources": {
-  "GOV": 55,
+  "GOV": 54,
   "GOV+SNIEC": 8,
   "SNIEC": 2,
   "NECC": 1,
   "GOV+NECC": 1,
   "DEV": 12
  },
- "publish": "跳过（--no-upload）"
+ "publish": "跳过（未配置 R2 环境变量）"
 }
