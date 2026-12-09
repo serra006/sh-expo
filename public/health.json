@@ -1,11 +1,11 @@
 {
  "ok": true,
- "checked_at": "2026-12-08 15:13:02",
- "version": "63e8d0bc90f2",
+ "checked_at": "2026-12-09 14:00:35",
+ "version": "90f161283425",
  "count": 80,
  "calendar_count": 8,
- "new_count": 4,
- "removed_count": 2,
+ "new_count": 0,
+ "removed_count": 0,
  "sources": {
   "GOV": 57,
   "GOV+SNIEC": 8,
