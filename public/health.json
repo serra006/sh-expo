@@ -1,18 +1,10 @@
 {
- "ok": true,
- "checked_at": "2026-12-11 19:02:29",
- "version": "8b3b9fbfd38a",
- "count": 88,
- "calendar_count": 8,
- "new_count": 1,
- "removed_count": 1,
- "sources": {
-  "GOV": 66,
-  "GOV+SNIEC": 8,
-  "SNIEC": 2,
-  "NECC": 1,
-  "GOV+NECC": 1,
-  "DEV": 10
- },
- "publish": "跳过（未配置 R2 环境变量）"
+ "ok": false,
+ "checked_at": "2026-12-12 19:19:09",
+ "prev_version": "8b3b9fbfd38a",
+ "prev_count": 88,
+ "attempt_count": 67,
+ "problems": [
+  "数据源 GOV+SNIEC 从 8 场变成 0 场，疑似站点改版"
+ ]
 }
