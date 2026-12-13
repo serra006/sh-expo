@@ -1,9 +1,9 @@
 {
  "ok": false,
- "checked_at": "2026-12-12 19:19:09",
+ "checked_at": "2026-12-13 17:14:04",
  "prev_version": "8b3b9fbfd38a",
  "prev_count": 88,
- "attempt_count": 67,
+ "attempt_count": 62,
  "problems": [
   "数据源 GOV+SNIEC 从 8 场变成 0 场，疑似站点改版"
  ]
