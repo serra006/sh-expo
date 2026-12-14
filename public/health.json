@@ -1,18 +1,10 @@
 {
- "ok": true,
- "checked_at": "2026-12-14 09:26:34",
- "version": "49f1ad5211fe",
- "count": 87,
- "calendar_count": 10,
- "new_count": 17,
- "removed_count": 9,
- "sources": {
-  "GOV": 66,
-  "GOV+SNIEC": 8,
-  "SNIEC": 2,
-  "NECC": 1,
-  "GOV+NECC": 1,
-  "DEV": 9
- },
- "publish": "跳过（--no-upload）"
+ "ok": false,
+ "checked_at": "2026-12-14 17:37:14",
+ "prev_version": "49f1ad5211fe",
+ "prev_count": 87,
+ "attempt_count": 68,
+ "problems": [
+  "数据源 GOV+SNIEC 从 8 场变成 0 场，疑似站点改版"
+ ]
 }
