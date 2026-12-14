@@ -67,7 +67,7 @@ try {
     "setTopic:t=>{curTopic=t;render();}, getCAL:()=>CAL, openCalDetail:openCalDetail," +
     "kindOf:kindOf, getKINDS:()=>KINDS," +
     "getRems:()=>rems, favSet:()=>fav, setCal:()=>{calY=today.getFullYear();calM=today.getMonth();calDay=null;tab='calendar';render();}," +
-    "pickDay:d=>{calDay=d;render();}};");
+    "pickDay:d=>{calDay=d;render();}, setEvents:setEvents};");
   api = fn(document, window, localStorage, console);
   console.log("PASS  脚本执行无异常");
 } catch (e) {
@@ -357,11 +357,23 @@ check("每场展会通道都带公众号名",
 check("公众号名不是同一句公用词",
   !JSON.stringify(api.getEVENTS()).includes("用展会全名搜索"));
 check("公众号名覆盖不同展会",
-  wxNames.size >= api.getEVENTS().length * 0.9,
+  // 场次会随过期动态变少，比例阈值留点余量；公用词由上一项单独兜住
+  wxNames.size >= api.getEVENTS().length * 0.8,
   wxNames.size + " 个不同名称 / " + api.getEVENTS().length + " 场");
 
 // 11 参加入口（1.5 新增）
-const withSignup = api.getEVENTS().find(x => x.signup && x.signup.url);
+// 当天数据里有没有「官网来源」的展会取决于抓取结果（备案页来源不探测预登记），
+// 没有就临时注入一条带 signup 的展会，保证渲染分支始终被测到
+let withSignup = api.getEVENTS().find(x => api.kindOf(x) === "expo" && x.signup && x.signup.url);
+let synthSignup = null;
+if (!withSignup) {
+  const base = api.getEVENTS().find(x => api.kindOf(x) === "expo");
+  synthSignup = Object.assign({}, base, {
+    id: "__test_signup__", name: "测试预登记展会",
+    signup: {url: "https://example.com/pre-register", label: "观众预登记"}});
+  api.setEvents(api.getEVENTS().concat([synthSignup]));
+  withSignup = synthSignup;
+}
 check("存在带预登记入口的展会", !!withSignup, withSignup ? withSignup.name : "无");
 if (withSignup) {
   api.openDetail(withSignup.id);
@@ -372,6 +384,7 @@ if (withSignup) {
     withSignup.signup.label);
   check("提示已找到预登记页", els.panel.innerHTML.includes("直接去登记"));
 }
+if (synthSignup) api.setEvents(api.getEVENTS().filter(x => x.id !== "__test_signup__"));
 
 const filing = api.getEVENTS().find(x => x.website_kind === "filing" && x.website);
 check("存在商务委备案页展会", !!filing);
@@ -439,6 +452,29 @@ check("防降级：远端更旧时不覆盖",
 check("防降级：远端更新时接受",
   api.newerThanLocal({generated_at: "2099-01-01 00:00:00"}) === true);
 check("防降级：远端无时间戳时放行", api.newerThanLocal({version: "x"}) === true);
+
+// 11 过期剔除 + 状态重算（2.2）
+const nowYMD = (() => {
+  const d = new Date();
+  return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-"
+       + String(d.getDate()).padStart(2, "0");
+})();
+const baseEv = api.getEVENTS()[0];
+const expiredEv = Object.assign({}, baseEv, {
+  id: "__test_expired__", name: "已结束的测试展会",
+  start: "2020-01-01", end: "2020-01-02", status: "ongoing"});
+const ongoingEv = Object.assign({}, baseEv, {
+  id: "__test_ongoing__", name: "今天还在的测试展会",
+  start: "2020-01-01", end: nowYMD, status: "upcoming"});
+const n0 = api.getEVENTS().length;
+api.applyRemote({version: "v-exp", count: n0 + 2, generated_at: "2099-01-01 00:00:00",
+  events: api.getEVENTS().concat([expiredEv, ongoingEv])}, api.REMOTE_ENDPOINTS[0]);
+check("已结束场次不进列表", api.getEVENTS().length === n0 + 1 &&
+  !api.getEVENTS().some(e => e.id === "__test_expired__"), n0 + " → " + api.getEVENTS().length);
+check("最后一天是今天的场次保留并标进行中",
+  (api.getEVENTS().find(e => e.id === "__test_ongoing__") || {}).status === "ongoing");
+check("列表里没有 end 早于今天的条目",
+  api.getEVENTS().every(e => String(e.end || e.start).slice(0, 10) >= nowYMD));
 
 const bad = checks.filter(c => !c[1]);
 console.log("\n" + (bad.length ? "✗ " + bad.length + " 项失败" : "✓ 全部 " + checks.length + " 项通过"));

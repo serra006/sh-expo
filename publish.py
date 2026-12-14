@@ -59,8 +59,68 @@ def dump(path, obj, pretty=False):
         f.write("\n")
 
 
+def atomic_sources(e):
+    """把 source 拆成真实数据源。merge() 会给两边都命中的条目拼出
+    「GOV+SNIEC」这类组合标签，它不是站点，只是两份名单重名的结果。"""
+    out = []
+    for s in str(e.get("source") or "?").split("+"):
+        s = s.strip()
+        if s and s not in out:
+            out.append(s)
+    return out
+
+
 def source_counts(events):
-    return dict(collections.Counter(e.get("source", "?") for e in events))
+    """按真实站点计数（组合标签拆开算）。
+
+    闸门原来直接 Counter(e["source"])，把「GOV+SNIEC」当成第四个数据源：
+    2026-12-12 起连续三天，两份名单恰好没有重名场次，这个组合标签从 8 场变成 0 场，
+    被闸门判成「站点改版」拦下整天发布，线上数据停在 12-11，那批 12-11/12-12
+    结束的展会就一直在 App 里挂着。组合标签消失不是故障，真实站点归零才是。
+    """
+    c = collections.Counter()
+    for e in events:
+        c.update(atomic_sources(e))
+    return dict(c)
+
+
+def _date(s):
+    try:
+        return datetime.strptime(str(s or "")[:10], "%Y-%m-%d").date()
+    except (ValueError, TypeError):
+        return None
+
+
+def end_date(e):
+    """条目的结束日期；缺 end 用 start；都没有或格式不对返回 None。"""
+    return _date(e.get("end") or e.get("start"))
+
+
+def drop_expired(events, today=None):
+    """按日期剔除已结束的场次，并就地校正 status。
+
+    fetch.py 抓取时已经过滤过一次，但那是「抓取那一刻」的判断：
+      - 抓取失败或被闸门拦下时，上一版数据里的旧场次会一直挂在 App 里；
+      - 数据源偶尔把已结束的排期仍标成 ongoing；
+      - App 端离线缓存几天后，本地那份也是旧的。
+    所以发布层再兜一道：end（没有则 start）早于今天的直接丢，日期缺失/畸形的不丢，
+    宁可在列表上多待一天，也不误删。
+    """
+    today = today or datetime.now(CST).date()
+    kept, dropped = [], []
+    for e in events:
+        end = end_date(e)
+        if end is None:
+            kept.append(e)
+            continue
+        if end < today:
+            dropped.append(e.get("name", "?"))
+            continue
+        st = _date(e.get("start"))
+        if st is not None:
+            e["status"] = "ongoing" if st <= today <= end else "upcoming"
+        kept.append(e)
+    return kept, dropped
 
 
 # ---------------------------------------------------------------- 公众号名称清洗
@@ -299,15 +359,25 @@ def validate(payload, prev, min_ratio, min_count, max_age_hours):
         problems.append("没有任何未结束的展会，疑似只抓到了历史数据")
 
     if prev:
-        pn = prev.get("count") or len(prev.get("events") or [])
+        # 基线也用「今天还活着的」上一版条数：展会多为 1~3 天排期，直接拿包含
+        # 已结束场次的旧 count 比，会在周末集中撤展那天误报「场次骤降」。
+        today_d = datetime.now(CST).date()
+        pe = prev.get("events") or []
+        pn = sum(1 for e in pe
+                 if (end_date(e) is None or end_date(e) >= today_d))
         if pn and n < pn * min_ratio:
             problems.append("场次骤降：%d → %d（低于 %d%%），拒绝覆盖上一版"
                             % (pn, n, int(min_ratio * 100)))
-        ps = source_counts(prev.get("events") or [])
-        ns = source_counts(events)
-        for src, cnt in ps.items():
-            if cnt >= 3 and ns.get(src, 0) == 0:
-                problems.append("数据源 %s 从 %d 场变成 0 场，疑似站点改版" % (src, cnt))
+        # 真实站点是否整体抓空，看 fetch 的原始抓取条数（raw_sources），不看合并后的 active：
+        # SNIEC 只挂近两个月排期，展会结束的那几天 active 里天然是 0 场，不是站点改版。
+        # 上一版还没带 raw_sources（旧格式）时跳过这项，不误判。
+        pr = prev.get("raw_sources") or {}
+        cr = payload.get("raw_sources") or {}
+        if pr and cr:
+            for src, cnt in pr.items():
+                if cnt >= 3 and cr.get(src, 0) == 0:
+                    problems.append("数据源 %s 原始抓取从 %d 条变成 0 条，疑似站点改版"
+                                    % (src, cnt))
 
     return problems
 
@@ -380,6 +450,8 @@ def build(payload, prev):
         "new_tag_days": NEW_TAG_DAYS,
         "removed_count": removed,
         "sources": source_counts(events),
+        # 上一版闸门的判断依据：各源原始抓取条数（fetch.py 产出，随 latest 带到下一版对比）
+        "raw_sources": payload.get("raw_sources") or {},
         "calendar_count": len(calendar),
         "calendar": calendar,
         # 注入 first_seen 放在 version 算完之后：不参与哈希，否则每天都会变
@@ -452,6 +524,11 @@ def main():
     if added_dev or dropped_dev:
         print("[DEV] 开发者大会：并入 %d 场，剔除已结束 %d 场"
               % (added_dev, len(dropped_dev)))
+    events, expired = drop_expired(events)
+    payload["events"] = events
+    payload["count"] = len(events)
+    if expired:
+        print("[GATE] 已结束场次剔除：%d 场" % len(expired))
     cal_n = len(payload.get("calendar") or [])
     if cal_n:
         print("[DEV] 年度大会日历：%d 场（只有月份，无确切日期，不进列表）" % cal_n)
@@ -500,6 +577,7 @@ def main():
         "version": latest["version"], "count": latest["count"],
         "calendar_count": latest["calendar_count"],
         "new_count": latest["new_count"], "removed_count": latest["removed_count"],
+        "expired_dropped": len(expired),
         "sources": latest["sources"], "publish": note,
     }, pretty=True)
 

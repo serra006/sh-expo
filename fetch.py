@@ -927,6 +927,10 @@ def main():
         "updated": payload["updated"],
         "city": "上海",
         "count": len(active),
+        # 各源原始抓取条数（过滤结束场次之前）：发布层的闸门靠它判断
+        # 「站点是不是改版/抓不到了」，不能看 active —— SNIEC 这类站点只挂近两个月排期，
+        # 展会都结束的那几天 active 里天然是 0 条，那不是故障。
+        "raw_sources": {"GOV": len(gov), "NECC": len(necc), "SNIEC": len(sniec)},
         "events": active,
     }
     out2 = os.path.join(DATA, "events_active.json")

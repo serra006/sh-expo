@@ -337,7 +337,7 @@ if (!String.prototype.padStart) {
   };
 }
 let DATA = __DATA__;
-let EVENTS = DATA.events || [];
+let EVENTS = [];
 // 全年大会日历：只有月份、没有确切日期，所以不在 EVENTS 里，单独渲染
 let CAL = DATA.calendar || [];
 const MIN_COUNT = 30;
@@ -364,6 +364,27 @@ const pd = s => { const p = s.split("-").map(Number); return new Date(p[0], p[1]
 const days = s => Math.round((pd(s) - today) / 86400000);
 const byId = id => EVENTS.find(e => e.id === id);
 const esc = s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+
+/* 数据可能来自 APK 内置快照、上一次缓存，或者服务端几天没刷新成功：
+   一律按手机当天日期再过一遍 —— 已结束的（end 早于今天）直接不显示，
+   status 也按今天重算，不再相信服务端下发的 status。
+   2026-12-12 起采集被质量闸门误拦了三天，线上停在 12-11 的数据里
+   12-11/12-12 结束的 23 场展会还顶着「进行中」挂在列表上，就是缺这一道。 */
+const TODAY = YMD(today);
+const alive = e => {
+  const end = String((e && (e.end || e.start)) || "").slice(0, 10);
+  return !end || end >= TODAY;
+};
+function setEvents(list){
+  EVENTS = (list || []).filter(alive).map(function(e){
+    const s = String(e.start || "").slice(0, 10);
+    const en = String(e.end || e.start || "").slice(0, 10);
+    if (s && s <= TODAY && TODAY <= en) e.status = "ongoing";
+    else if (s && TODAY < s) e.status = "upcoming";
+    return e;
+  });
+}
+setEvents(DATA.events || []);
 
 /* 「新」标记：条目首次出现后 N 天内显示。N 由 latest.json 的 new_tag_days 下发，
    默认 7 天；窗口过期后自动消失，不需要重新下载数据。 */
@@ -1246,7 +1267,7 @@ function rebuildDerived(){
 function applyRemote(o, base){
   const oldIds = new Set(EVENTS.map(e => e.id));
   DATA = o;
-  EVENTS = o.events;
+  setEvents(o.events);
   CAL = o.calendar || [];
   const added = EVENTS.filter(e => !oldIds.has(e.id)).length;
   if (base && ENDPOINTS[0] !== base) {
@@ -1307,7 +1328,7 @@ function bootSync(){
     if (cached) {
       try {
         const o = JSON.parse(cached);
-        if (validData(o)) { DATA = o; EVENTS = o.events; CAL = o.calendar || []; }
+        if (validData(o)) { DATA = o; setEvents(o.events); CAL = o.calendar || []; }
       } catch(e) {}
     }
   }
