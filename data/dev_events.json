@@ -9,340 +9,6 @@
  },
  "events": [
   {
-   "id": "DEV-ddc2026-20261205",
-   "name": "DDC2026 地瓜机器人开发者大会",
-   "subtitle": "好奇成真 · 48 小时全链路机器人黑客松",
-   "start": "2026-12-05",
-   "end": "2026-12-07",
-   "time_text": "3 天（黑客松 48 小时，实验室不闭馆）",
-   "venue": "上海张江科学会堂",
-   "venue_short": "张江",
-   "address": "上海市浦东新区张江科学会堂",
-   "district": "浦东新区",
-   "category": "开发者大会",
-   "kind_type": "dev",
-   "topics": [
-    "AI",
-    "机器人"
-   ],
-   "featured": true,
-   "featured_tag": "30 万奖池",
-   "organizer": "地瓜机器人（D-Robotics）",
-   "website": "",
-   "website_kind": "filing",
-   "kind": "开发者活动",
-   "source": "DEV",
-   "verified_at": "2026-11-30",
-   "halls": "",
-   "official_type": "",
-   "admit": {
-    "level": "public",
-    "kind": "免费需审核",
-    "summary": "免费报名，提交「好奇心证明」后 72 小时内审核，入围者收到 DDC2026 好奇心护照。提供会期免费住宿（双人标间）、往返交通补贴与全程餐饮补贴。",
-    "how": "微信关注「地瓜机器人」公众号，在招募推文点「阅读原文」或扫文中二维码填报名表，提交你想让 AI 干什么实事，等待审核通知",
-    "where": "地瓜机器人微信公众号",
-    "steps": "",
-    "deadline": "2026-11-30",
-    "fee": "免费",
-    "verified": true,
-    "channels": [
-     {
-      "name": "公众号报名（扫码填表）",
-      "who": "机器人 / 具身智能 / 嵌入式 / 算法开发者，也设新手赛道（提供图形化 + AI 辅助编程）",
-      "where": "公众号「地瓜机器人」",
-      "window": "11-02 开放，11-30 截止",
-      "steps": "微信搜「地瓜机器人」→ 关注 → 找 DDC2026 招募推文 → 点「阅读原文」或扫码填表",
-      "note": "需提交「好奇心证明」，即在报名表里说明想让 AI 干什么实事；2-4 人组队，可跨校跨公司；现场借用 RDK 开发套件，不用自带硬件",
-      "deadline": "2026-11-30",
-      "state": "",
-      "wechat": {
-       "name": "地瓜机器人",
-       "type": "公众号",
-       "verified": false
-      }
-     }
-    ],
-    "wechat": {
-     "name": "地瓜机器人",
-     "type": "公众号",
-     "verified": false
-    }
-   },
-   "signup": {
-    "url": "",
-    "label": "公众号内报名（11-30 截止）",
-    "qr_only": true
-   },
-   "intro": "地瓜机器人年度开发者大会，第四届，落在张江科学会堂。核心是 48 小时垂直机器人黑客松（30 万现金奖池、每人 10 亿 Token、RDK 套件现场借用），另有 3 大分论坛、12 场技术工作坊（Ultralytics 授 YOLO 实战、人形机器人组装、端侧智能）、150+ 机器人品类现场上手。阿里云、百度智能云、腾讯云、Qoder 都是大会合作伙伴。",
-   "note": "报名 11-30 23:59 截止；不写代码也能报新手赛道。48 小时黑客松 30 万奖池，12-06 还有 Motphys 的强化学习工作坊（公众号私信「硅基工作坊」，限 40 人）。"
-  },
-  {
-   "id": "DEV-rvidc-sh-20261210",
-   "name": "2026 RISC-V 产业发展大会（RVIDC）",
-   "subtitle": "标准筑基 · 创新引领 · 2000 ㎡ 生态展区",
-   "start": "2026-12-10",
-   "end": "2026-12-11",
-   "time_text": "2 天（12-10 开幕式 + 高峰论坛 + 技术与产业论坛，12-11 七个专题论坛平行）",
-   "venue": "张江科学会堂（海科厅）",
-   "venue_short": "张江科学会堂",
-   "address": "上海市浦东新区海科路 1393 号",
-   "district": "浦东新区",
-   "city": "上海",
-   "category": "开发者大会",
-   "kind_type": "dev",
-   "topics": [
-    "RISC-V",
-    "AI",
-    "芯片"
-   ],
-   "featured": true,
-   "featured_tag": "张江高科 × RISC-V 工委会",
-   "organizer": "中国电子工业标准化技术协会 RISC-V 工作委员会 × 上海张江高科技园区开发股份有限公司",
-   "website": "",
-   "website_kind": "",
-   "kind": "开发者活动",
-   "source": "DEV",
-   "halls": "",
-   "official_type": "",
-   "admit": {
-    "level": "public",
-    "kind": "需报名",
-    "summary": "观众报名已开放，入口只在公众号推文的「大会报名通道」二维码里，没有可分享的表单链接。",
-    "how": "微信打开「张江发布」11-28 的报名推文，扫文中「大会报名通道」二维码登记",
-    "where": "公众号「张江发布」的报名推文（扫码报名）",
-    "steps": "微信搜「张江发布」→ 找 11-28 推文《报名开启！RISC-V+AI 算力盛会启幕》→ 扫报名二维码 → 填信息",
-    "deadline": "",
-    "fee": "未标注（观众报名页面未写票价）",
-    "verified": true,
-    "channels": [
-     {
-      "name": "公众号扫码报名",
-      "who": "RISC-V / 芯片与 IP 工程师、编译器与基础软件开发者、AI 算力与智算平台团队、高校研究者",
-      "where": "公众号「张江发布」的报名推文",
-      "window": "即刻起，名额有限",
-      "steps": "微信搜「张江发布」→ 11-28 报名推文 → 扫「大会报名通道」二维码",
-      "note": "12-10 上午开幕式含倪光南院士报告、产业路线图启动、RISE 亚太站点共建；12-11 七个专题论坛：高性能和人工智能（一/二）、智能硬件与机器人、智能物联与嵌入式、汽车电子、RISC-V+DSA+EDA、人才培养、基础软件与生态",
-      "deadline": "",
-      "state": "",
-      "wechat": {
-       "name": "张江发布",
-       "type": "公众号",
-       "verified": true
-      }
-     }
-    ],
-    "wechat": {
-     "name": "张江发布",
-     "type": "公众号",
-     "verified": true
-    }
-   },
-   "signup": {
-    "url": "",
-    "label": "公众号内扫码报名",
-    "qr_only": true
-   },
-   "intro": "RISC-V 工委会的年度产业盛会，2000 ㎡ 生态展区约 25 家企业展位、20 多家开源社区与科研机构同场。12-10 上午开幕式与高峰论坛：倪光南院士讲 RISC-V 端侧 AI 芯片与智能机器人、产业路线图启动、RISE 亚太站点共建、年度优秀产品发布，圆桌压轴聊「RISC-V 与 AI 协同发展」；下午是技术与产业论坛。12-11 七个专题论坛并行，AI 相关的有「RISC-V 高性能和人工智能（一）（二）」「智能硬件与机器人」「基础软件与生态系统」，同期还有 RISC-V AI 软硬件生态专题研讨会。",
-   "note": "报名只有公众号里的二维码，没有可分享的表单链接；12-11 上下午各有一场「高性能和人工智能」，AI 方向别跑错场次。",
-   "verified_at": "2026-11-30"
-  },
-  {
-   "id": "DEV-agenthack-sh-20261212",
-   "name": "AgentHack Shanghai",
-   "subtitle": "Elasticsearch × Qoder 构建 AI Agent 应用",
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "time_text": "10:30 – 18:00（含午餐）",
-   "venue": "阿里巴巴徐汇滨江园区",
-   "venue_short": "阿里滨江",
-   "address": "上海市徐汇区（具体场地以报名页通知为准）",
-   "district": "徐汇区",
-   "category": "开发者大会",
-   "kind_type": "dev",
-   "topics": [
-    "AI"
-   ],
-   "featured": true,
-   "featured_tag": "Qoder 官方",
-   "organizer": "Elastic 社区 × 阿里云 × Qoder",
-   "website": "https://elastic.huodongxing.com/event/5885527618000",
-   "website_kind": "official",
-   "kind": "开发者活动",
-   "source": "DEV",
-   "halls": "",
-   "official_type": "",
-   "admit": {
-    "level": "public",
-    "kind": "免费限额",
-    "summary": "免费，限额 70 人，报满即止。当天含午餐，活动提供 1 个月 Qoder CN 专业版会员。",
-    "how": "在活动行页面直接报名，名额先到先得，无需审核",
-    "where": "活动行",
-    "steps": "",
-    "deadline": "",
-    "fee": "免费",
-    "verified": true,
-    "channels": [
-     {
-      "name": "活动行报名",
-      "who": "开发者 / AI Coding 实践者 / 搜索与 RAG 工程师 / 带业务问题找原型的产品与创业团队",
-      "where": "活动行",
-      "window": "名额 70 人，报满即止",
-      "steps": "",
-      "note": "以实战为主，需自带笔记本；建议赛前装好 Qoder CN 并跑通一次检索",
-      "deadline": "",
-      "state": "",
-      "wechat": null
-     }
-    ],
-    "wechat": null
-   },
-   "signup": {
-    "url": "https://elastic.huodongxing.com/event/5885527618000",
-    "label": "活动行报名"
-   },
-   "intro": "一天的黑客松式实战：上午主题分享 + Qoder AI Coding 工作坊，下午 4 小时集中创作，现场交付可运行的 Agent 原型。Qoder 是唯一指定 AI Coding 工具，研发到场答疑。",
-   "note": "限额 70 人，是这份清单里最适合「动手」的一场。",
-   "verified_at": "2026-11-14"
-  },
-  {
-   "id": "DEV-ai4s-sh-20261212",
-   "name": "2026 亚太科研与工程智能大会",
-   "subtitle": "Asia-Pacific AI for Science Conference · 智启科研新范式",
-   "start": "2026-12-12",
-   "end": "2026-12-13",
-   "time_text": "2 天（1 场主论坛 + 3 大分论坛）",
-   "venue": "上海科学会堂",
-   "venue_short": "科学会堂",
-   "address": "上海市黄浦区南昌路 47 号",
-   "district": "黄浦区",
-   "city": "上海",
-   "category": "开发者大会",
-   "kind_type": "dev",
-   "topics": [
-    "AI",
-    "科研"
-   ],
-   "featured": false,
-   "featured_tag": "",
-   "organizer": "上海人工智能研究院 × 生物谷（指导单位：上海交通大学）",
-   "website": "",
-   "website_kind": "filing",
-   "kind": "开发者活动",
-   "source": "DEV",
-   "halls": "",
-   "official_type": "",
-   "admit": {
-    "level": "public",
-    "kind": "需报名",
-    "summary": "扫码填表报名，线下 500 席先到先得。主办方未公开注册费标准，报名前建议先电话确认。",
-    "how": "扫官方推文里的报名二维码填表，或直接联系主办方姜老师 17321098232 咨询参会与费用",
-    "where": "公众号「上海人工智能研究院」的大会报名推文",
-    "steps": "",
-    "deadline": "",
-    "fee": "",
-    "verified": true,
-    "channels": [
-     {
-      "name": "扫码报名",
-      "who": "高校与院所 PI / 药企与 Biotech 研发 / AI 公司与科研机器人厂商的 CTO、架构师 / 算力平台负责人",
-      "where": "公众号「上海人工智能研究院」的大会报名推文",
-      "window": "席位有限，先到先得",
-      "steps": "微信搜「上海人工智能研究院」→ 找 2026 亚太科研与工程智能大会报名推文 → 扫码填表",
-      "note": "官方没放独立报名链接，二维码在推文里；注册费未公开，会务咨询 17321098232",
-      "deadline": "",
-      "state": "",
-      "wechat": {
-       "name": "上海人工智能研究院",
-       "type": "公众号",
-       "verified": true
-      }
-     }
-    ],
-    "wechat": {
-     "name": "上海人工智能研究院",
-     "type": "公众号",
-     "verified": true
-    }
-   },
-   "signup": {
-    "url": "",
-    "label": "公众号内扫码报名",
-    "qr_only": true
-   },
-   "intro": "AI for Science 主题的学术 + 产业会议，1 主论坛 + 3 分论坛。议题包括 AI Scientist 如何重构科研流程、科研具身智能与科研机器人的感知-决策-执行一体化、科学智能体自主实验推理、AI 制药与 AIDD 落地、科学大模型的可信与合规。讲者以上交、上海人工智能研究院、清华、中科院系为主。",
-   "note": "偏科研与学术场景，不是 AI Coding 实战；想去先电话确认注册费与席位。",
-   "verified_at": "2026-11-16"
-  },
-  {
-   "id": "DEV-devcon-modelscope-20261212",
-   "name": "2026 魔搭开发者大会 ModelScope DevCon",
-   "subtitle": "AI Native 开发者主场 · 4 大技术方向 + 开发者开放麦",
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "time_text": "全天（1 天，4 大技术方向平行）",
-   "venue": "西岸艺术中心 N 馆",
-   "venue_short": "西岸",
-   "address": "上海市徐汇区西岸艺术中心 N 馆（龙腾大道）",
-   "district": "徐汇区",
-   "city": "上海",
-   "category": "开发者大会",
-   "kind_type": "dev",
-   "topics": [
-    "AI",
-    "开源"
-   ],
-   "featured": true,
-   "featured_tag": "魔搭官方",
-   "organizer": "魔搭社区 ModelScope（阿里巴巴）",
-   "website": "",
-   "website_kind": "filing",
-   "kind": "开发者活动",
-   "source": "DEV",
-   "halls": "",
-   "official_type": "",
-   "admit": {
-    "level": "public",
-    "kind": "免费限额",
-    "summary": "免费报名，席位有限先到先得。报名入口在公众号推文里跳转大会官网，官网是前端渲染页，没有可单独分享的报名 URL。",
-    "how": "微信打开 ModelScope 公众号的大会推文，点「阅读原文」或扫文中二维码进大会官网填表报名",
-    "where": "公众号「ModelScope」的大会推文（扫码进官网）",
-    "steps": "微信搜「ModelScope」→ 找 12 月 12 日魔搭开发者大会推文 → 点阅读原文或扫码 → 官网填表",
-    "deadline": "",
-    "fee": "免费",
-    "verified": true,
-    "channels": [
-     {
-      "name": "公众号扫码报名",
-      "who": "AI Native 开发者 / 独立开发者 / 开源项目维护者 / 模型与推理框架工程师 / 做 Agent 落地的团队",
-      "where": "公众号「ModelScope」的大会推文",
-      "window": "即刻起，席位有限先到先得",
-      "steps": "微信搜「ModelScope」→ 找大会推文 → 点阅读原文/扫码 → 官网填表报名",
-      "note": "4 大方向：前沿基座与开源生态、AI Infra（训推引擎与量化加速）、多模态生成与应用、FDE 与 AI 业务落地；另设开发者开放麦",
-      "deadline": "",
-      "state": "",
-      "wechat": {
-       "name": "ModelScope",
-       "type": "公众号",
-       "verified": false
-      }
-     }
-    ],
-    "wechat": {
-     "name": "ModelScope",
-     "type": "公众号",
-     "verified": false
-    }
-   },
-   "signup": {
-    "url": "",
-    "label": "公众号内扫码报名",
-    "qr_only": true
-   },
-   "intro": "魔搭年度开发者大会，定档西岸艺术中心 N 馆。4 大技术方向：前沿基座与开源生态（后训练、端侧、开源安全）、AI Infra（训练框架、推理引擎、极限量化、异构算力）、多模态生成与应用（图像视频生成、工作流编排、生成加速）、FDE 与 AI 业务落地。首批讲者来自 Qwen、Kimi、MiniMax、阶跃、面壁、腾讯混元、百度文心、Unsloth、vLLM、SGLang、ComfyUI、Red Hat 等，现场发布魔搭社区新能力。",
-   "note": "12-12 这天上海有四场可选（本场、AgentHack、亚太 AI4S、Rust × AI Meetup），都在徐汇/黄浦/浦东一带。",
-   "verified_at": "2026-11-23"
-  },
-  {
    "id": "DEV-volcengine-force-20261216",
    "name": "2026 火山引擎 FORCE 原动力大会",
    "subtitle": "Agentic AI 重塑产业 · 豆包大模型年度发布 · 5000 ㎡ 展区",
@@ -465,128 +131,6 @@
    "verified_at": "2026-11-30"
   },
   {
-   "id": "DEV-dtalk-20261210",
-   "name": "D-TALK：视觉落地，通用感知与场景鲁棒性的交叉验证",
-   "subtitle": "iTalk 沙龙 · 从 3D 感知到 4D 预演与 VLA 落地",
-   "start": "2026-12-10",
-   "end": "2026-12-10",
-   "time_text": "14:00 – 16:00（13:30 签到）",
-   "venue": "新辰临港中心 C3 号楼 5 楼",
-   "venue_short": "临港新辰",
-   "address": "上海市浦东新区临港新片区水芸北路 9 弄 C3 号楼 5 楼",
-   "district": "浦东新区",
-   "city": "上海",
-   "category": "开发者大会",
-   "kind_type": "dev",
-   "topics": [
-    "AI",
-    "计算机视觉",
-    "具身智能"
-   ],
-   "featured": false,
-   "featured_tag": "",
-   "organizer": "iTalk 沙龙",
-   "website": "https://www.huodongxing.com/event/4890162001911",
-   "website_kind": "official",
-   "kind": "开发者活动",
-   "source": "DEV",
-   "halls": "",
-   "official_type": "",
-   "admit": {
-    "level": "public",
-    "kind": "免费限额",
-    "summary": "免费，限额 120 人，活动行直接报名，先到先得。",
-    "how": "打开活动行页面点「报名」，填联系方式提交即可",
-    "where": "活动行",
-    "steps": "huodongxing.com/event/4890162001911 → 报名 → 填信息",
-    "deadline": "",
-    "fee": "免费",
-    "verified": true,
-    "channels": [
-     {
-      "name": "活动行报名",
-      "who": "做机器视觉 / 具身感知 / 工业质检与端侧部署的工程师、算法与产品负责人",
-      "where": "活动行",
-      "window": "120 席，报满即止",
-      "steps": "",
-      "note": "三场分享 + 圆桌：桐识、沐辰智能、耘挚科技讲 3D 到 4D 预演、透明反光物体单帧深度补全、VLM+Skill Graph+VLA 编排、29.2% 显存保住 98.9% 效能",
-      "deadline": "",
-      "state": "",
-      "wechat": null
-     }
-    ],
-    "wechat": null
-   },
-   "signup": {
-    "url": "https://www.huodongxing.com/event/4890162001911",
-    "label": "活动行报名"
-   },
-   "intro": "一场把「视觉落地」三条路线放在一起交叉验证的沙龙：通用具身感知（3D 感知→4D 预演→VLA 落地）、非结构化自然环境下的抗干扰（高温高湿、动态遮挡）、工业行为识别（工序遗漏与操作错误的视觉防错）。技术上讲透了透明/反光/吸光物体让传统 3D 视觉失效后，用掩膜编码结构光加「光学 + AI 先验」做单帧深度补全；端侧量化把显存压到 29.2% 仍保住 98.9% 效能，老旧 CPU 与手机首 token 提速 30%–47%。讲者来自桐识、沐辰智能、耘挚科技，落地案例覆盖制造与新零售门店。",
-   "note": "在临港新片区，离市区远（16 号线沿线），下午场要留出通勤时间；免费但只有 120 席。",
-   "verified_at": "2026-12-07"
-  },
-  {
-   "id": "DEV-rust-ai-20261212",
-   "name": "Rust × AI Meetup（上海）",
-   "subtitle": "Kong 主办 · 4 场分享 7 位讲者 · Agent 记忆与沙箱",
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "time_text": "13:30 – 17:30（签到 13:30）",
-   "venue": "Kong 上海办公室",
-   "venue_short": "Kong 办公室",
-   "address": "上海市徐汇区（报名后可见详细地址）",
-   "district": "徐汇区",
-   "city": "上海",
-   "category": "开发者大会",
-   "kind_type": "dev",
-   "topics": [
-    "Rust",
-    "AI",
-    "Agent"
-   ],
-   "featured": false,
-   "featured_tag": "Kong",
-   "organizer": "Kong",
-   "website": "https://www.huodongxing.com/event/5889744872900",
-   "website_kind": "official",
-   "kind": "开发者活动",
-   "source": "DEV",
-   "halls": "",
-   "official_type": "",
-   "admit": {
-    "level": "public",
-    "kind": "免费限额",
-    "summary": "免费，活动行报名，上限 500 人；详细地址报名后可见。",
-    "how": "活动行页面点「报名」提交，审核通过后显示场地地址",
-    "where": "活动行",
-    "steps": "huodongxing.com/event/5889744872900 → 报名 → 报名成功后看地址",
-    "deadline": "",
-    "fee": "免费",
-    "verified": true,
-    "channels": [
-     {
-      "name": "活动行报名",
-      "who": "Rust 开发者、做 Agent 运行时/沙箱/记忆系统的工程师、网关与基础设施团队",
-      "where": "活动行",
-      "window": "上限 500 人，报满即止",
-      "steps": "",
-      "note": "4 场：Nowledge Labs 古思为讲 Agent 记忆系统、Kong 周王充讲超越智能体沙箱、复旦徐辉团队讲 AI 赋能 Unsafe Rust 文档与验证、南大王志刚团队讲面向 Agent 的 Rust 性能基准",
-      "deadline": "",
-      "state": "",
-      "wechat": null
-     }
-    ],
-    "wechat": null
-   },
-   "signup": {
-    "url": "https://www.huodongxing.com/event/5889744872900",
-    "label": "活动行报名"
-   },
-   "intro": "Rust 与 AI 交叉的线下技术场，四场分享都在工程一线：Agent 记忆系统怎么设计与检索、智能体沙箱的隔离边界怎么划、用 AI 给 Unsafe Rust 补文档与做形式化验证、以及面向 Agent 负载的 Rust 基准怎么建。讲者来自 Kong、Nowledge Labs、复旦大学与南京大学，Kong 的工程高级总监开场，含茶歇与自由交流。",
-   "note": "12-12 当天上海最密集的一天，同城还有魔搭 DevCon、AgentHack、亚太 AI4S，只能挑一场。",
-   "verified_at": "2026-12-07"
-  },
-  {
    "id": "DEV-dacon-sh-20261218",
    "name": "DACon 2026 上海站 · Agentic AI 超级智能体系统架构峰会",
    "subtitle": "1 主论坛 + 15 个 Agent 专题 · OpenLake 与 Agent+数仓免费专场",
@@ -678,12 +222,12 @@
    "admit": {
     "level": "public",
     "kind": "免费/付费票",
-    "summary": "活动行售票，¥0 免费票与 ¥198 / ¥388 付费票并存，限 500 人；不支持退款，主办方开票。",
+    "summary": "活动行售票，¥0 免费票与 ¥198 付费票并存，限 500 人；不支持退款，主办方开票。",
     "how": "活动行页面选票档下单，免费票也需走一遍下单流程",
     "where": "活动行",
     "steps": "huodongxing.com/event/2889976954700 → 选票档 → 下单 → 报名后看地址",
     "deadline": "",
-    "fee": "¥0 / 198 / 388",
+    "fee": "¥0 / 198（原 388 档已下线）",
     "verified": true,
     "channels": [
      {
@@ -706,7 +250,7 @@
    },
    "intro": "把 AI 往边缘侧推的一天：通信网络、分布式机房、芯片、云原生与工业设备这些既有能力在 Agent 时代的新价值。四个篇章覆盖边缘 AI 与端侧智能、AI Agent、算力网络、工业 AI 落地，讲者以科研专家和一线技术创业者为主，内容偏实践案例与踩坑。",
    "note": "免费票数量有限，付费票不支持退款；地址在青浦，报名后才可见。",
-   "verified_at": "2026-12-07"
+   "verified_at": "2026-12-14"
   },
   {
    "id": "DEV-ai-compiler-20261226",
@@ -768,9 +312,292 @@
    "intro": "2026 年最后一场 Meet AI Compiler，主题是「统一编程与 Agent 协同优化」。干货密度高：PyPTO 如何用一套编程模型同时组织片内并行与超节点协作；蔚来 Laser-DiT 怎么用控制面/数据面分层编译解决世界模型在多引擎、多代 GPU 上的精度漂移与迁移成本；TileAI 的 TileFoundry 把编译器做成给 Agent 提供可信事实的底座（以 Qwen3.8-27B prefill 为例讲 roofline 驱动的逐步优化）；以及 Agent 驱动算子生成与国产芯片（海光 DCU）上的自动调优实践。",
    "note": "收费很低但只有 150 席；和「2027 AI 进化峰会」同为 12-26，一个在徐汇、一个在张江，时间不冲突可连着跑。",
    "verified_at": "2026-12-07"
+  },
+  {
+   "id": "DEV-dataagent-sh-20261219",
+   "name": "阿里云 AIDBS Data Agent AI 实战营 · 上海站",
+   "subtitle": "一句话跑通「智能洞察 → 可视化报告 → 数据应用」",
+   "start": "2026-12-19",
+   "end": "2026-12-19",
+   "time_text": "13:30 – 17:10（上半场分享，下半场动手实操）",
+   "venue": "上海千禧海鸥大酒店 2F 天和厅",
+   "venue_short": "千禧海鸥",
+   "address": "上海市长宁区延安西路 2588 号",
+   "district": "长宁区",
+   "city": "上海",
+   "category": "开发者大会",
+   "kind_type": "dev",
+   "topics": [
+    "AI",
+    "Agent",
+    "数据"
+   ],
+   "featured": true,
+   "featured_tag": "阿里云瑶池",
+   "organizer": "阿里云瑶池数据库（AIDBS）",
+   "website": "https://page.aliyun.com/form/act1450251252/index.htm",
+   "website_kind": "official",
+   "kind": "开发者活动",
+   "source": "DEV",
+   "halls": "",
+   "official_type": "",
+   "admit": {
+    "level": "public",
+    "kind": "免费限额",
+    "summary": "免费报名，需在阿里云表单里填姓名/手机/公司与职位，并说明想分析的数据来源；现场带自己的笔记本才能参加 Hands-on 环节。",
+    "how": "打开阿里云表单页填表提交，提交后可扫码进交流群拿活动指南",
+    "where": "阿里云表单页（page.aliyun.com）",
+    "steps": "打开表单页 → 填姓名/手机/企业/职位/数据场景 → 提交 → 扫码进群",
+    "deadline": "",
+    "fee": "免费",
+    "verified": true,
+    "channels": [
+     {
+      "name": "阿里云表单报名",
+      "who": "数据分析师、业务运营、数据平台与 Agent 应用开发者、想把报表和洞察做成应用的团队",
+      "where": "阿里云表单页",
+      "window": "席位有限，先到先得",
+      "steps": "page.aliyun.com/form/act1450251252/index.htm → 填表 → 提交",
+      "note": "14:05 企业级 Data Agent：从业务理解到可靠交付；14:35 发展现状与演进；15:00 数据+Agent 双轮的企业多业态落地；15:45 起 75 分钟动手实操",
+      "deadline": "",
+      "state": "",
+      "wechat": null
+     }
+    ],
+    "wechat": null
+   },
+   "signup": {
+    "url": "https://page.aliyun.com/form/act1450251252/index.htm",
+    "label": "阿里云表单报名"
+   },
+   "intro": "阿里云 AI 原生数据库（AIDBS）的 Data Agent 动手场，主办方口径是 IDC 中国 Data Agent 领导者、BIRD-CRITIC-1.0-Open / DAB / BIRD-INTERACT 三榜第一。上半场三场分享：企业级 Data Agent 怎样从业务理解走到可靠交付（阿里云数据库产品事业部高级技术专家徐大丁）、Data Agent 的发展现状与演进（产品专家彭聆然）、企业多业态下的双轮落地（豫园股份 AI 智能科技中心资深技术总监杨诚）；下半场用一个多小时动手，接上自己的数据跑通「智能洞察分析 → 可视化报告 → 构建数据应用」，带走属于自己的一份业务分析报告。",
+   "note": "免费但要带笔记本，空手到场参加不了 Hands-on；12-19 同日青浦还有一场工赋学院的工业 FDE 课程体验场，撞车只能挑一场。",
+   "verified_at": "2026-12-14"
+  },
+  {
+   "id": "DEV-antigravity-hz-20261227",
+   "name": "谷歌 Antigravity（反重力）开发者大会",
+   "subtitle": "杭州场 · Antigravity 上手 × AI Agent 开发工作流",
+   "start": "2026-12-27",
+   "end": "2026-12-27",
+   "time_text": "13:00 – 16:00（含开放麦）",
+   "venue": "首章新所",
+   "venue_short": "首章新所",
+   "address": "浙江省杭州市上城区水墩北路 1 号",
+   "district": "上城区",
+   "city": "杭州",
+   "category": "开发者大会",
+   "kind_type": "dev",
+   "topics": [
+    "AI",
+    "Agent",
+    "AI Coding"
+   ],
+   "featured": true,
+   "featured_tag": "Google Antigravity",
+   "organizer": "培风社",
+   "website": "https://luma.com/6ibdt82f",
+   "website_kind": "official",
+   "kind": "开发者活动",
+   "source": "DEV",
+   "halls": "",
+   "official_type": "",
+   "admit": {
+    "level": "public",
+    "kind": "免费需审核",
+    "summary": "免费，报名需主办方审核；开放一天已 200+ 人报名，按填写信息统一审核，通过后加微信进群并拿到具体安排。",
+    "how": "在 Luma 页面填报名问卷（背景、关注方向、想交流的问题），审核通过后加主办方微信进群",
+    "where": "Luma 活动页（luma.com/6ibdt82f）",
+    "steps": "打开 Luma 页 → 填报名问卷 → 等审核 → 加主办微信 → 进群",
+    "deadline": "",
+    "fee": "免费",
+    "verified": true,
+    "channels": [
+     {
+      "name": "Luma 报名（需审核）",
+      "who": "正在用或想用 Antigravity / Agent 工作流写代码的开发者、独立开发者、AI Coding 实践者",
+      "where": "Luma 活动页",
+      "window": "报名中，按问卷统一审核",
+      "steps": "luma.com/6ibdt82f → Register → 填问卷 → 等审核",
+      "note": "四条主线：Antigravity 上手与开发工作流、Agent 在编码/调试/验证中的实际用法、项目 Demo 与踩坑、自由交流与开放麦；可申请 8–10 分钟分享",
+      "deadline": "",
+      "state": "",
+      "wechat": {
+       "name": "培风社",
+       "type": "公众号",
+       "verified": false
+      }
+     }
+    ],
+    "wechat": {
+     "name": "培风社",
+     "type": "公众号",
+     "verified": false
+    }
+   },
+   "signup": {
+    "url": "https://luma.com/6ibdt82f",
+    "label": "Luma 报名（需审核）"
+   },
+   "intro": "杭州的开发者线下聚会，主角是 Google 的 Antigravity——从 Agent Manager 演进出来的独立「反重力」指挥中心，可以同时管多个本地 Agent，另带原生终端与 IDE 扩展，底层是与 Gemini 联合训练的智能体框架，支持异步后台 Agent 工作流。议程不讲概念：Antigravity 上手体验与开发工作流、AI Agent 在编码/调试/验证里的真实用法、项目 Demo 与踩坑复盘，最后是开放麦，愿意分享可以申请 8–10 分钟。",
+   "note": "在杭州上城区，上海虹桥/南站高铁过去 1 小时上下；免费但必须过审，问卷要写清背景和想交流的问题；通过后加主办微信 Platalisant 进群。",
+   "verified_at": "2026-12-14"
+  },
+  {
+   "id": "DEV-oss-camp-20270123",
+   "name": "首届开源英才冬令营（AI4S 科研实战）",
+   "subtitle": "上海交大 5 天 · 科学模型 × 科研 Agent × 国产 GPU",
+   "start": "2027-01-23",
+   "end": "2027-01-27",
+   "time_text": "线下 5 天（01-23~27）；报名后先在线自学并交作业",
+   "venue": "上海交通大学闵行校区",
+   "venue_short": "上交闵行",
+   "address": "上海市闵行区东川路 800 号",
+   "district": "闵行区",
+   "city": "上海",
+   "category": "开发者大会",
+   "kind_type": "dev",
+   "topics": [
+    "AI",
+    "科研",
+    "GPU"
+   ],
+   "featured": false,
+   "featured_tag": "",
+   "organizer": "中国光华科技基金会 × 上海人工智能实验室 × 上海交通大学 × 沐曦股份",
+   "website": "https://developer.metax-tech.com/activities/44",
+   "website_kind": "official",
+   "kind": "开发者活动",
+   "source": "DEV",
+   "halls": "",
+   "official_type": "",
+   "admit": {
+    "level": "public",
+    "kind": "免费需选拔",
+    "summary": "报名免费；先在线自学 Science-Agent-Lab 课程并提交作业，按作业与材料选拔约 40 人入营。营期提供食宿与教学算力，往返交通自理，需自带电脑并全程参加。",
+    "how": "在沐曦开发者社区活动页填报名信息 → 按课程仓库自学并在 issue 区交作业 → 登记作业成果 → 1 月上旬等入营通知",
+    "where": "沐曦开发者社区活动页（developer.metax-tech.com）",
+    "steps": "打开活动页 → 填报名表 → 记下用户名 → 学课程交作业 → 登记成果 → 等入营通知",
+    "deadline": "2027-01-03 23:59",
+    "fee": "免费（入营含食宿与算力）",
+    "verified": true,
+    "channels": [
+     {
+      "name": "官网报名 + 作业选拔",
+      "who": "硕博生、高校青年教师、企业用户与研究人员、开发者；计算机/AI/数学及生物、化学、材料、气象、工程背景均可",
+      "where": "沐曦开发者社区活动页",
+      "window": "2026-12-07 起报名，2027-01-03 23:59 截止",
+      "steps": "developer.metax-tech.com/activities/44 → 填表 → 交作业 → 登记成果",
+      "note": "五个方向：抗体设计、药物筛选、材料模拟、汽车气动优化、气象预报；用科学模型、科研 Agent 与国产 GPU 做到成果路演；企业开发者名额约占 20%",
+      "deadline": "2027-01-03",
+      "state": "",
+      "wechat": null
+     }
+    ],
+    "wechat": null
+   },
+   "signup": {
+    "url": "https://developer.metax-tech.com/activities/44",
+    "label": "官网报名（作业选拔）"
+   },
+   "intro": "上海 AI 实验室、上海交大、沐曦与中国光华科技基金会联合办的 AI for Science 冬令营，不是听课型：报名后先在线自学 Science-Agent-Lab 课程、在 issue 区交作业，再按作业选拔约 40 人进 1 月 23–27 日在交大闵行的线下营。五个方向——抗体设计、药物筛选、材料模拟、汽车气动优化、气象预报，要求用科学模型、科研 Agent 与国产 GPU 从方案设计、基线跑通做到对照实验、复现与成果路演；营期食宿与教学算力由主办方提供。",
+   "note": "报名 2027-01-03 23:59 截止，先报名再交作业，作业是入选主要依据；线下只招约 40 人，企业开发者约占 20%，要能全程 5 天到场。",
+   "verified_at": "2026-12-14"
+  },
+  {
+   "id": "DEV-gongfu-sh-20270107",
+   "name": "2027「工赋上海」创新大会",
+   "subtitle": "工业 AI 战略与落地 · 三天 11 个板块 · 4000+ 工业人",
+   "start": "2027-01-07",
+   "end": "2027-01-09",
+   "time_text": "3 天（主论坛/开幕式 + 11 个板块 + 展区）",
+   "venue": "上海静安 · 新业坊（市北高新云置大厦老厂房）",
+   "venue_short": "静安新业坊",
+   "address": "上海市静安区市北高新园区云置大厦老厂房",
+   "district": "静安区",
+   "city": "上海",
+   "category": "开发者大会",
+   "kind_type": "dev",
+   "topics": [
+    "AI",
+    "工业",
+    "制造"
+   ],
+   "featured": false,
+   "featured_tag": "",
+   "organizer": "上海市工业互联网协会（指导：上海市经济和信息化委员会）",
+   "website": "",
+   "website_kind": "filing",
+   "kind": "开发者活动",
+   "source": "DEV",
+   "halls": "",
+   "official_type": "",
+   "admit": {
+    "level": "public",
+    "kind": "需报名（公众号扫码）",
+    "summary": "报名入口只在协会公众号推文里的二维码，没有可分享的表单链接；日程仍在共创，最终以协会公布为准。",
+    "how": "微信关注「上海市工业互联网协会」，在大会报名推文里扫码进报名通道，报名后留意公众号与邮件通知",
+    "where": "公众号「上海市工业互联网协会」",
+    "steps": "微信搜「上海市工业互联网协会」→ 找 2027 工赋上海报名推文 → 扫码填表",
+    "deadline": "",
+    "fee": "未公布",
+    "verified": true,
+    "channels": [
+     {
+      "name": "公众号扫码报名",
+      "who": "制造业 CIO 与数智化负责人、工业 AI 与工业软件团队、链主企业与产业投资人",
+      "where": "公众号「上海市工业互联网协会」",
+      "window": "报名中，日程持续更新",
+      "steps": "微信搜「上海市工业互联网协会」→ 报名推文 → 扫码",
+      "note": "11 个板块含主论坛/开幕式、工赋学院课程发布、航空航天专场、AI+制造产品发布、先进制造路演与展区；路演与展位另设报名表（路演 12-20 24:00 截止）",
+      "deadline": "",
+      "state": "",
+      "wechat": {
+       "name": "上海市工业互联网协会",
+       "type": "公众号",
+       "verified": true
+      }
+     }
+    ],
+    "wechat": {
+     "name": "上海市工业互联网协会",
+     "type": "公众号",
+     "verified": true
+    }
+   },
+   "signup": {
+    "url": "",
+    "label": "公众号内扫码报名",
+    "qr_only": true
+   },
+   "intro": "上海市工业互联网协会的年度工业 AI 大会，落在静安市北高新的老厂房（新业坊），三天 11 个板块：主论坛与开幕式由院长、链主企业决策者和一线 CIO 同台定调，另有工赋学院课程发布、航空航天专场、AI+制造产品发布、先进制造项目路演和展区，预计 4000+ 工业人到场。适合关心「AI 进工厂怎么落」的人，议题偏战略、场景与交付，不是模型和 coding 的技术细节。",
+   "note": "产业向大会，不是纯开发者场；报名只能扫协会公众号推文里的二维码，日程仍在共创，以协会公布为准。路演/展位另一张报名表 12-20 24:00 截止。",
+   "verified_at": "2026-12-14"
   }
  ],
  "calendar": [
+  {
+   "name": "GDPS 全球开发者先锋大会",
+   "month": 3,
+   "month_text": "3 月",
+   "city": "上海 · 张江",
+   "org": "上海市经信委等",
+   "scope": "上海",
+   "note": "2026 年 3 月 27–29 已在徐汇西岸国际会展中心办完（1 场开幕式 + 3 场赛事 + 50 场工作坊）。2027 年日期待公布。",
+   "url": null,
+   "wechat": "上海经信委"
+  },
+  {
+   "name": "奇点智能技术大会",
+   "month": 4,
+   "month_text": "4 月",
+   "city": "上海（首站）",
+   "org": "奇点智能研究院 × CSDN",
+   "scope": "上海",
+   "note": "2027 三站联动：4 月上海、8 月北京、11 月深圳，上海站确切日期待公布。议题覆盖大模型、AI 原生软件研发、AI Infra 与 AgenticOps、多模态与世界模型、具身智能与物理 AI。",
+   "url": null,
+   "wechat": "CSDN"
+  },
   {
    "name": "百度 Create 开发者大会",
    "month": 4,
@@ -781,6 +608,17 @@
    "note": "往年 4 月办，文心大模型与 AI 应用主战场。2027 年日期待公布。",
    "url": null,
    "wechat": "百度AI"
+  },
+  {
+   "name": "OpenNexus China（含 PyTorchCon / KubeCon + CloudNativeCon）",
+   "month": 5,
+   "month_text": "5 月",
+   "city": "上海",
+   "org": "PyTorch 基金会 / CNCF / Linux 基金会",
+   "scope": "上海",
+   "note": "2027-05-12~13 已定档上海，PyTorchCon 首次落地中国并与 KubeCon + CloudNativeCon China 同场，预计 2000+ AI 开发者。PyTorchCon CFP 2027-01-10 截止，早鸟票 2027-02-23 截止，报名走官方站。",
+   "url": null,
+   "wechat": "CNCF"
   },
   {
    "name": "华为 HDC 开发者大会",
@@ -805,17 +643,6 @@
    "wechat": "世界人工智能大会"
   },
   {
-   "name": "云栖大会",
-   "month": 9,
-   "month_text": "9 月",
-   "city": "杭州 · 云栖小镇",
-   "org": "阿里云",
-   "scope": "外地",
-   "note": "往年 9 月办，通义与 Qoder 的新版本多在这里发布，需提前抢票。2026 年已办，2027 年日期待公布。",
-   "url": "https://yunqi.aliyun.com",
-   "wechat": "云栖大会"
-  },
-  {
    "name": "Inclusion · 外滩大会",
    "month": 9,
    "month_text": "9 月",
@@ -827,6 +654,17 @@
    "wechat": "外滩大会"
   },
   {
+   "name": "云栖大会",
+   "month": 9,
+   "month_text": "9 月",
+   "city": "杭州 · 云栖小镇",
+   "org": "阿里云",
+   "scope": "外地",
+   "note": "往年 9 月办，通义与 Qoder 的新版本多在这里发布，需提前抢票。2026 年已办，2027 年日期待公布。",
+   "url": "https://yunqi.aliyun.com",
+   "wechat": "云栖大会"
+  },
+  {
    "name": "腾讯全球数字生态大会",
    "month": 9,
    "month_text": "9 月",
@@ -836,17 +674,6 @@
    "note": "往年 9 月办，腾讯云与混元的主场，WorkBuddy 这类工具多在此设分论坛。2027 年日期待公布。",
    "url": null,
    "wechat": "腾讯云"
-  },
-  {
-   "name": "GDPS 全球开发者先锋大会",
-   "month": 3,
-   "month_text": "3 月",
-   "city": "上海 · 张江",
-   "org": "上海市经信委等",
-   "scope": "上海",
-   "note": "2026 年 3 月 27–29 已在徐汇西岸国际会展中心办完（1 场开幕式 + 3 场赛事 + 50 场工作坊）。2027 年日期待公布。",
-   "url": null,
-   "wechat": "上海经信委"
   },
   {
    "name": "CNCC 中国计算机大会",
