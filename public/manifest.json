@@ -3,10 +3,10 @@
  "count": 71,
  "calendar_count": 10,
  "new_count": 0,
- "updated": "2026-12-20 08:00:03",
- "generated_at": "2026-12-20 08:00:08",
+ "updated": "2026-12-21 08:35:04",
+ "generated_at": "2026-12-21 08:35:08",
  "latest_bytes": 130440,
- "latest_sha256": "5b28976581cabc40fb756173404d81bc0682435d54876573aa6180768266f0ca",
+ "latest_sha256": "a22e6a2784ea50d6200e941b976a58036092178ace2e69166c802d35909994ac",
  "endpoints": [
   "https://serra006.github.io/sh-expo/public",
   "https://cdn.jsdelivr.net/gh/serra006/sh-expo@main/public",
