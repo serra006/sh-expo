@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-15 07:02:01",
+ "updated": "2026-12-21 08:35:04",
  "city": "上海",
- "count": 58,
+ "count": 66,
  "raw_sources": {
-  "GOV": 127,
+  "GOV": 135,
   "NECC": 574,
   "SNIEC": 29
  },
@@ -62,7 +62,8 @@
    "website_kind": "filing",
    "kind": "展览排期",
    "source": "GOV",
-   "status": "upcoming"
+   "status": "ongoing",
+   "first_seen": "2026-11-25"
   },
   {
    "id": "GOV+NECC-b4a046aa5e",
@@ -129,7 +130,65 @@
      "name": "活动行",
      "url": "https://www.huodongxing.com/search?keyword=%E4%B8%8A%E6%B5%B7%E5%8A%A8%E6%BC%AB%E6%96%87%E5%8C%96"
     }
-   ]
+   ],
+   "first_seen": "2026-11-25"
+  },
+  {
+   "id": "GOV-d59f7281c5",
+   "name": "2027第45届上海珠宝首饰暨矿物宝石展览会",
+   "start": "2027-01-15",
+   "end": "2027-01-18",
+   "venue": "上海展览中心",
+   "venue_short": "展览中心",
+   "district": "静安区",
+   "category": "文化创意",
+   "topics": [
+    "时尚纺织"
+   ],
+   "featured": false,
+   "featured_tag": "",
+   "admit": {
+    "level": "public",
+    "kind": "预登记免费",
+    "summary": "免费，提前实名预登记最省事；现场凭身份证原件入场。",
+    "how": "专业展惯例：提前在官网或公众号实名预登记可免费入场，现场凭身份证原件核验；未预登记可能需买现场票或无法入场",
+    "where": "微信公众号「上海珠宝首饰暨矿物宝石展览会」",
+    "steps": "微信搜公众号「上海珠宝首饰暨矿物宝石展览会」→ 关注 → 菜单「观众预登记」",
+    "deadline": "",
+    "fee": "",
+    "verified": false,
+    "channels": [
+     {
+      "name": "观众预登记",
+      "who": "行业观众 / 一般观众",
+      "where": "微信公众号「上海珠宝首饰暨矿物宝石展览会」",
+      "window": "开展前 1–2 个月开放，开展前 1–3 天截止",
+      "steps": "",
+      "note": "预登记免费；逾期未登记可能需买现场票，热门展甚至会限流不让进",
+      "deadline": "",
+      "state": "",
+      "wechat": {
+       "name": "上海珠宝首饰暨矿物宝石展览会",
+       "type": "公众号",
+       "verified": false
+      }
+     }
+    ],
+    "wechat": {
+     "name": "上海珠宝首饰暨矿物宝石展览会",
+     "type": "公众号",
+     "verified": false
+    }
+   },
+   "halls": "",
+   "organizer": "上海海名会展有限公司",
+   "official_type": "其他涉外展",
+   "website": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=43f1fab8-2ef3-4888-b57c-d1b94a750fd3",
+   "website_kind": "filing",
+   "kind": "展览排期",
+   "source": "GOV",
+   "status": "upcoming",
+   "first_seen": "2026-12-15"
   },
   {
    "id": "GOV-5a3b1f5bca",
@@ -183,7 +242,63 @@
    "website_kind": "filing",
    "kind": "展览排期",
    "source": "GOV",
-   "status": "upcoming"
+   "status": "upcoming",
+   "first_seen": "2026-11-25"
+  },
+  {
+   "id": "GOV-95ead9fd22",
+   "name": "2027上海CME国际机床展览会",
+   "start": "2027-03-01",
+   "end": "2027-03-04",
+   "venue": "上海新国际博览中心",
+   "venue_short": "新国际",
+   "district": "浦东新区",
+   "category": "工业制造",
+   "topics": [],
+   "featured": false,
+   "featured_tag": "",
+   "admit": {
+    "level": "public",
+    "kind": "预登记免费",
+    "summary": "免费，提前实名预登记最省事；现场凭身份证原件入场。",
+    "how": "专业展惯例：提前在官网或公众号实名预登记可免费入场，现场凭身份证原件核验；未预登记可能需买现场票或无法入场",
+    "where": "微信公众号「上海CME国际机床展览会」",
+    "steps": "微信搜公众号「上海CME国际机床展览会」→ 关注 → 菜单「观众预登记」",
+    "deadline": "",
+    "fee": "",
+    "verified": false,
+    "channels": [
+     {
+      "name": "观众预登记",
+      "who": "行业观众 / 一般观众",
+      "where": "微信公众号「上海CME国际机床展览会」",
+      "window": "开展前 1–2 个月开放，开展前 1–3 天截止",
+      "steps": "",
+      "note": "预登记免费；逾期未登记可能需买现场票，热门展甚至会限流不让进",
+      "deadline": "",
+      "state": "",
+      "wechat": {
+       "name": "上海CME国际机床展览会",
+       "type": "公众号",
+       "verified": false
+      }
+     }
+    ],
+    "wechat": {
+     "name": "上海CME国际机床展览会",
+     "type": "公众号",
+     "verified": false
+    }
+   },
+   "halls": "",
+   "organizer": "上海华品展览服务有限公司",
+   "official_type": "涉外经济技术展",
+   "website": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=f0ac10da-852b-4322-a622-4cfbaef3acd9",
+   "website_kind": "filing",
+   "kind": "展览排期",
+   "source": "GOV",
+   "status": "upcoming",
+   "first_seen": "2026-12-15"
   },
   {
    "id": "GOV-e36f11d05c",
@@ -237,7 +352,65 @@
    "website_kind": "filing",
    "kind": "展览排期",
    "source": "GOV",
-   "status": "upcoming"
+   "status": "upcoming",
+   "first_seen": "2026-11-25"
+  },
+  {
+   "id": "GOV-f6f6a08d4d",
+   "name": "2027上海国际功能性纺织品(春夏)展览会",
+   "start": "2027-03-08",
+   "end": "2027-03-09",
+   "venue": "上海世博展览馆",
+   "venue_short": "世博展览馆",
+   "district": "浦东新区",
+   "category": "纺织服装",
+   "topics": [
+    "时尚纺织"
+   ],
+   "featured": false,
+   "featured_tag": "",
+   "admit": {
+    "level": "public",
+    "kind": "预登记免费",
+    "summary": "免费，提前实名预登记最省事；现场凭身份证原件入场。",
+    "how": "专业展惯例：提前在官网或公众号实名预登记可免费入场，现场凭身份证原件核验；未预登记可能需买现场票或无法入场",
+    "where": "微信公众号「上海国际功能性纺织品(春夏)展览会」",
+    "steps": "微信搜公众号「上海国际功能性纺织品(春夏)展览会」→ 关注 → 菜单「观众预登记」",
+    "deadline": "",
+    "fee": "",
+    "verified": false,
+    "channels": [
+     {
+      "name": "观众预登记",
+      "who": "行业观众 / 一般观众",
+      "where": "微信公众号「上海国际功能性纺织品(春夏)展览会」",
+      "window": "开展前 1–2 个月开放，开展前 1–3 天截止",
+      "steps": "",
+      "note": "预登记免费；逾期未登记可能需买现场票，热门展甚至会限流不让进",
+      "deadline": "",
+      "state": "",
+      "wechat": {
+       "name": "上海国际功能性纺织品(春夏)展览会",
+       "type": "公众号",
+       "verified": false
+      }
+     }
+    ],
+    "wechat": {
+     "name": "上海国际功能性纺织品(春夏)展览会",
+     "type": "公众号",
+     "verified": false
+    }
+   },
+   "halls": "",
+   "organizer": "上海腾达展览服务有限公司",
+   "official_type": "涉外经济技术展",
+   "website": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=4e0c4357-4bca-4dc3-970b-d55b656dce7a",
+   "website_kind": "filing",
+   "kind": "展览排期",
+   "source": "GOV",
+   "status": "upcoming",
+   "first_seen": "2026-12-16"
   },
   {
    "id": "GOV-4c3b3e7964",
@@ -293,7 +466,8 @@
    "website_kind": "filing",
    "kind": "展览排期",
    "source": "GOV",
-   "status": "upcoming"
+   "status": "upcoming",
+   "first_seen": "2026-11-25"
   },
   {
    "id": "GOV-57e59963a6",
@@ -349,7 +523,8 @@
    "website_kind": "filing",
    "kind": "展览排期",
    "source": "GOV",
-   "status": "upcoming"
+   "status": "upcoming",
+   "first_seen": "2026-11-25"
   },
   {
    "id": "GOV-e9a4f10730",
@@ -405,7 +580,8 @@
    "website_kind": "filing",
    "kind": "展览排期",
    "source": "GOV",
-   "status": "upcoming"
+   "status": "upcoming",
+   "first_seen": "2026-11-25"
   },
   {
    "id": "GOV-2b941ebd59",
@@ -459,7 +635,8 @@
    "website_kind": "filing",
    "kind": "展览排期",
    "source": "GOV",
-   "status": "upcoming"
+   "status": "upcoming",
+   "first_seen": "2026-12-14"
   },
   {
    "id": "GOV-c68bfdcb59",
@@ -513,7 +690,8 @@
    "website_kind": "filing",
    "kind": "展览排期",
    "source": "GOV",
-   "status": "upcoming"
+   "status": "upcoming",
+   "first_seen": "2026-11-25"
   },
   {
    "id": "GOV-65e8e13ad3",
@@ -567,7 +745,8 @@
    "website_kind": "filing",
    "kind": "展览排期",
    "source": "GOV",
-   "status": "upcoming"
+   "status": "upcoming",
+   "first_seen": "2026-11-25"
   },
   {
    "id": "GOV-3111cf0f1f",
@@ -621,7 +800,8 @@
    "website_kind": "filing",
    "kind": "展览排期",
    "source": "GOV",
-   "status": "upcoming"
+   "status": "upcoming",
+   "first_seen": "2026-11-25"
   },
   {
    "id": "GOV-8cef1044a7",
@@ -687,7 +867,8 @@
      "name": "活动行",
      "url": "https://www.huodongxing.com/search?keyword=%E5%AE%A0%E7%89%A9%E7%94%9F%E6%B4%BB%E6%96%B9%E5%BC%8F"
     }
-   ]
+   ],
+   "first_seen": "2026-11-25"
   },
   {
    "id": "GOV-171074e2b2",
@@ -743,7 +924,8 @@
    "website_kind": "filing",
    "kind": "展览排期",
    "source": "GOV",
-   "status": "upcoming"
+   "status": "upcoming",
+   "first_seen": "2026-12-15"
   },
   {
    "id": "GOV-9bc36c9775",
@@ -797,7 +979,8 @@
    "website_kind": "filing",
    "kind": "展览排期",
    "source": "GOV",
-   "status": "upcoming"
+   "status": "upcoming",
+   "first_seen": "2026-12-07"
   },
   {
    "id": "GOV-67b029f186",
@@ -853,7 +1036,8 @@
    "website_kind": "filing",
    "kind": "展览排期",
    "source": "GOV",
-   "status": "upcoming"
+   "status": "upcoming",
+   "first_seen": "2026-12-15"
   },
   {
    "id": "GOV-76cdfed1a3",
@@ -907,7 +1091,8 @@
    "website_kind": "filing",
    "kind": "展览排期",
    "source": "GOV",
-   "status": "upcoming"
+   "status": "upcoming",
+   "first_seen": "2026-12-15"
   },
   {
    "id": "GOV-79aea4a078",
@@ -961,7 +1146,8 @@
    "website_kind": "filing",
    "kind": "展览排期",
    "source": "GOV",
-   "status": "upcoming"
+   "status": "upcoming",
+   "first_seen": "2026-11-25"
   },
   {
    "id": "GOV-c0430fa5aa",
@@ -1015,7 +1201,8 @@
    "website_kind": "filing",
    "kind": "展览排期",
    "source": "GOV",
-   "status": "upcoming"
+   "status": "upcoming",
+   "first_seen": "2026-11-25"
   },
   {
    "id": "GOV-8cada3bd8b",
@@ -1069,7 +1256,8 @@
    "website_kind": "filing",
    "kind": "展览排期",
    "source": "GOV",
-   "status": "upcoming"
+   "status": "upcoming",
+   "first_seen": "2026-11-25"
   },
   {
    "id": "GOV-cf978499f0",
@@ -1125,7 +1313,8 @@
    "website_kind": "filing",
    "kind": "展览排期",
    "source": "GOV",
-   "status": "upcoming"
+   "status": "upcoming",
+   "first_seen": "2026-11-25"
   },
   {
    "id": "GOV-a4de91f88c",
@@ -1179,7 +1368,8 @@
    "website_kind": "filing",
    "kind": "展览排期",
    "source": "GOV",
-   "status": "upcoming"
+   "status": "upcoming",
+   "first_seen": "2026-11-25"
   },
   {
    "id": "GOV-a23d50baea",
@@ -1233,7 +1423,8 @@
    "website_kind": "filing",
    "kind": "展览排期",
    "source": "GOV",
-   "status": "upcoming"
+   "status": "upcoming",
+   "first_seen": "2026-11-25"
   },
   {
    "id": "GOV-9f6262d423",
@@ -1287,7 +1478,118 @@
    "website_kind": "filing",
    "kind": "展览排期",
    "source": "GOV",
-   "status": "upcoming"
+   "status": "upcoming",
+   "first_seen": "2026-11-25"
+  },
+  {
+   "id": "GOV-ff06f0e532",
+   "name": "2027集装箱多式联运亚洲展",
+   "start": "2027-04-07",
+   "end": "2027-04-09",
+   "venue": "上海世博展览馆",
+   "venue_short": "世博展览馆",
+   "district": "浦东新区",
+   "category": "综合其他",
+   "topics": [],
+   "featured": false,
+   "featured_tag": "",
+   "admit": {
+    "level": "public",
+    "kind": "预登记免费",
+    "summary": "免费，提前实名预登记最省事；现场凭身份证原件入场。",
+    "how": "专业展惯例：提前在官网或公众号实名预登记可免费入场，现场凭身份证原件核验；未预登记可能需买现场票或无法入场",
+    "where": "微信公众号「集装箱多式联运亚洲展」",
+    "steps": "微信搜公众号「集装箱多式联运亚洲展」→ 关注 → 菜单「观众预登记」",
+    "deadline": "",
+    "fee": "",
+    "verified": false,
+    "channels": [
+     {
+      "name": "观众预登记",
+      "who": "行业观众 / 一般观众",
+      "where": "微信公众号「集装箱多式联运亚洲展」",
+      "window": "开展前 1–2 个月开放，开展前 1–3 天截止",
+      "steps": "",
+      "note": "预登记免费；逾期未登记可能需买现场票，热门展甚至会限流不让进",
+      "deadline": "",
+      "state": "",
+      "wechat": {
+       "name": "集装箱多式联运亚洲展",
+       "type": "公众号",
+       "verified": false
+      }
+     }
+    ],
+    "wechat": {
+     "name": "集装箱多式联运亚洲展",
+     "type": "公众号",
+     "verified": false
+    }
+   },
+   "halls": "",
+   "organizer": "英富曼会展（北京）有限公司",
+   "official_type": "涉外经济技术展",
+   "website": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=d6a08959-5f03-429f-aaed-abcad9d228d1",
+   "website_kind": "filing",
+   "kind": "展览排期",
+   "source": "GOV",
+   "status": "upcoming",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "GOV-f329c9b09b",
+   "name": "2027上海国际眼科和视光技术及设备展览会",
+   "start": "2027-04-09",
+   "end": "2027-04-10",
+   "venue": "上海跨国采购会展中心",
+   "venue_short": "跨国采购",
+   "district": "普陀区",
+   "category": "综合其他",
+   "topics": [],
+   "featured": false,
+   "featured_tag": "",
+   "admit": {
+    "level": "public",
+    "kind": "预登记免费",
+    "summary": "免费，提前实名预登记最省事；现场凭身份证原件入场。",
+    "how": "专业展惯例：提前在官网或公众号实名预登记可免费入场，现场凭身份证原件核验；未预登记可能需买现场票或无法入场",
+    "where": "微信公众号「上海国际眼科和视光技术及设备展览会」",
+    "steps": "微信搜公众号「上海国际眼科和视光技术及设备展览会」→ 关注 → 菜单「观众预登记」",
+    "deadline": "",
+    "fee": "",
+    "verified": false,
+    "channels": [
+     {
+      "name": "观众预登记",
+      "who": "行业观众 / 一般观众",
+      "where": "微信公众号「上海国际眼科和视光技术及设备展览会」",
+      "window": "开展前 1–2 个月开放，开展前 1–3 天截止",
+      "steps": "",
+      "note": "预登记免费；逾期未登记可能需买现场票，热门展甚至会限流不让进",
+      "deadline": "",
+      "state": "",
+      "wechat": {
+       "name": "上海国际眼科和视光技术及设备展览会",
+       "type": "公众号",
+       "verified": false
+      }
+     }
+    ],
+    "wechat": {
+     "name": "上海国际眼科和视光技术及设备展览会",
+     "type": "公众号",
+     "verified": false
+    }
+   },
+   "halls": "",
+   "organizer": "上海赛诺瑞会展有限公司",
+   "official_type": "涉外经济技术展",
+   "website": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=43dcc0ed-6c14-477a-b317-523e7aa6e60c",
+   "website_kind": "filing",
+   "kind": "展览排期",
+   "source": "GOV",
+   "status": "upcoming",
+   "first_seen": "2026-12-15"
   },
   {
    "id": "GOV-b02649bb44",
@@ -1343,7 +1645,8 @@
    "website_kind": "filing",
    "kind": "展览排期",
    "source": "GOV",
-   "status": "upcoming"
+   "status": "upcoming",
+   "first_seen": "2026-11-25"
   },
   {
    "id": "GOV-fac8e13953",
@@ -1397,7 +1700,8 @@
    "website_kind": "filing",
    "kind": "展览排期",
    "source": "GOV",
-   "status": "upcoming"
+   "status": "upcoming",
+   "first_seen": "2026-11-25"
   },
   {
    "id": "GOV-067ab7ce51",
@@ -1453,7 +1757,8 @@
    "website_kind": "filing",
    "kind": "展览排期",
    "source": "GOV",
-   "status": "upcoming"
+   "status": "upcoming",
+   "first_seen": "2026-11-25"
   },
   {
    "id": "GOV-8aac699b32",
@@ -1507,7 +1812,8 @@
    "website_kind": "filing",
    "kind": "展览排期",
    "source": "GOV",
-   "status": "upcoming"
+   "status": "upcoming",
+   "first_seen": "2026-11-25"
   },
   {
    "id": "GOV-0169475129",
@@ -1561,7 +1867,8 @@
    "website_kind": "filing",
    "kind": "展览排期",
    "source": "GOV",
-   "status": "upcoming"
+   "status": "upcoming",
+   "first_seen": "2026-11-25"
   },
   {
    "id": "GOV-afb037cfb7",
@@ -1615,7 +1922,8 @@
    "website_kind": "filing",
    "kind": "展览排期",
    "source": "GOV",
-   "status": "upcoming"
+   "status": "upcoming",
+   "first_seen": "2026-11-25"
   },
   {
    "id": "GOV-34650a8334",
@@ -1669,7 +1977,8 @@
    "website_kind": "filing",
    "kind": "展览排期",
    "source": "GOV",
-   "status": "upcoming"
+   "status": "upcoming",
+   "first_seen": "2026-11-25"
   },
   {
    "id": "GOV-719e13d5ef",
@@ -1725,7 +2034,8 @@
    "website_kind": "filing",
    "kind": "展览排期",
    "source": "GOV",
-   "status": "upcoming"
+   "status": "upcoming",
+   "first_seen": "2026-11-25"
   },
   {
    "id": "GOV-8ed83baa66",
@@ -1782,7 +2092,8 @@
    "website_kind": "filing",
    "kind": "展览排期",
    "source": "GOV",
-   "status": "upcoming"
+   "status": "upcoming",
+   "first_seen": "2026-12-14"
   },
   {
    "id": "GOV-60869939c0",
@@ -1838,7 +2149,8 @@
    "website_kind": "filing",
    "kind": "展览排期",
    "source": "GOV",
-   "status": "upcoming"
+   "status": "upcoming",
+   "first_seen": "2026-12-14"
   },
   {
    "id": "GOV-d06577407f",
@@ -1894,7 +2206,8 @@
    "website_kind": "filing",
    "kind": "展览排期",
    "source": "GOV",
-   "status": "upcoming"
+   "status": "upcoming",
+   "first_seen": "2026-12-14"
   },
   {
    "id": "GOV-deafd313e4",
@@ -1950,7 +2263,8 @@
    "website_kind": "filing",
    "kind": "展览排期",
    "source": "GOV",
-   "status": "upcoming"
+   "status": "upcoming",
+   "first_seen": "2026-12-14"
   },
   {
    "id": "GOV-2e596f147b",
@@ -2006,7 +2320,8 @@
    "website_kind": "filing",
    "kind": "展览排期",
    "source": "GOV",
-   "status": "upcoming"
+   "status": "upcoming",
+   "first_seen": "2026-12-14"
   },
   {
    "id": "GOV-764e489e84",
@@ -2062,7 +2377,8 @@
    "website_kind": "filing",
    "kind": "展览排期",
    "source": "GOV",
-   "status": "upcoming"
+   "status": "upcoming",
+   "first_seen": "2026-12-14"
   },
   {
    "id": "GOV-8f090390d5",
@@ -2118,7 +2434,8 @@
    "website_kind": "filing",
    "kind": "展览排期",
    "source": "GOV",
-   "status": "upcoming"
+   "status": "upcoming",
+   "first_seen": "2026-12-14"
   },
   {
    "id": "GOV-11c50b7670",
@@ -2174,7 +2491,8 @@
    "website_kind": "filing",
    "kind": "展览排期",
    "source": "GOV",
-   "status": "upcoming"
+   "status": "upcoming",
+   "first_seen": "2026-11-25"
   },
   {
    "id": "GOV-11771cd697",
@@ -2230,7 +2548,8 @@
    "website_kind": "filing",
    "kind": "展览排期",
    "source": "GOV",
-   "status": "upcoming"
+   "status": "upcoming",
+   "first_seen": "2026-11-25"
   },
   {
    "id": "GOV-93e45b487b",
@@ -2284,7 +2603,8 @@
    "website_kind": "filing",
    "kind": "展览排期",
    "source": "GOV",
-   "status": "upcoming"
+   "status": "upcoming",
+   "first_seen": "2026-11-25"
   },
   {
    "id": "GOV-394af6af5b",
@@ -2338,7 +2658,8 @@
    "website_kind": "filing",
    "kind": "展览排期",
    "source": "GOV",
-   "status": "upcoming"
+   "status": "upcoming",
+   "first_seen": "2026-11-25"
   },
   {
    "id": "GOV-697bba1440",
@@ -2392,7 +2713,8 @@
    "website_kind": "filing",
    "kind": "展览排期",
    "source": "GOV",
-   "status": "upcoming"
+   "status": "upcoming",
+   "first_seen": "2026-11-25"
   },
   {
    "id": "GOV-dd477cb6ef",
@@ -2446,7 +2768,8 @@
    "website_kind": "filing",
    "kind": "展览排期",
    "source": "GOV",
-   "status": "upcoming"
+   "status": "upcoming",
+   "first_seen": "2026-11-25"
   },
   {
    "id": "GOV-8e2b802908",
@@ -2500,7 +2823,8 @@
    "website_kind": "filing",
    "kind": "展览排期",
    "source": "GOV",
-   "status": "upcoming"
+   "status": "upcoming",
+   "first_seen": "2026-11-25"
   },
   {
    "id": "GOV-a9ffee2155",
@@ -2556,7 +2880,8 @@
    "website_kind": "filing",
    "kind": "展览排期",
    "source": "GOV",
-   "status": "upcoming"
+   "status": "upcoming",
+   "first_seen": "2026-11-25"
   },
   {
    "id": "GOV-25b084fc84",
@@ -2612,7 +2937,8 @@
    "website_kind": "filing",
    "kind": "展览排期",
    "source": "GOV",
-   "status": "upcoming"
+   "status": "upcoming",
+   "first_seen": "2026-11-25"
   },
   {
    "id": "GOV-3f5eb09038",
@@ -2668,7 +2994,8 @@
    "website_kind": "filing",
    "kind": "展览排期",
    "source": "GOV",
-   "status": "upcoming"
+   "status": "upcoming",
+   "first_seen": "2026-11-25"
   },
   {
    "id": "GOV-797c711e17",
@@ -2724,7 +3051,8 @@
    "website_kind": "filing",
    "kind": "展览排期",
    "source": "GOV",
-   "status": "upcoming"
+   "status": "upcoming",
+   "first_seen": "2026-11-25"
   },
   {
    "id": "GOV-2c3640ea51",
@@ -2780,7 +3108,8 @@
    "website_kind": "filing",
    "kind": "展览排期",
    "source": "GOV",
-   "status": "upcoming"
+   "status": "upcoming",
+   "first_seen": "2026-11-25"
   },
   {
    "id": "GOV-4f5491cac6",
@@ -2836,7 +3165,173 @@
    "website_kind": "filing",
    "kind": "展览排期",
    "source": "GOV",
-   "status": "upcoming"
+   "status": "upcoming",
+   "first_seen": "2026-11-25"
+  },
+  {
+   "id": "GOV-b7090e1eea",
+   "name": "2027上海国际可控核聚变能产业展览会",
+   "start": "2027-07-07",
+   "end": "2027-07-09",
+   "venue": "上海新国际博览中心",
+   "venue_short": "新国际",
+   "district": "浦东新区",
+   "category": "综合其他",
+   "topics": [],
+   "featured": false,
+   "featured_tag": "",
+   "admit": {
+    "level": "public",
+    "kind": "预登记免费",
+    "summary": "免费，提前实名预登记最省事；现场凭身份证原件入场。",
+    "how": "专业展惯例：提前在官网或公众号实名预登记可免费入场，现场凭身份证原件核验；未预登记可能需买现场票或无法入场",
+    "where": "微信公众号「上海国际可控核聚变能产业展览会」",
+    "steps": "微信搜公众号「上海国际可控核聚变能产业展览会」→ 关注 → 菜单「观众预登记」",
+    "deadline": "",
+    "fee": "",
+    "verified": false,
+    "channels": [
+     {
+      "name": "观众预登记",
+      "who": "行业观众 / 一般观众",
+      "where": "微信公众号「上海国际可控核聚变能产业展览会」",
+      "window": "开展前 1–2 个月开放，开展前 1–3 天截止",
+      "steps": "",
+      "note": "预登记免费；逾期未登记可能需买现场票，热门展甚至会限流不让进",
+      "deadline": "",
+      "state": "",
+      "wechat": {
+       "name": "上海国际可控核聚变能产业展览会",
+       "type": "公众号",
+       "verified": false
+      }
+     }
+    ],
+    "wechat": {
+     "name": "上海国际可控核聚变能产业展览会",
+     "type": "公众号",
+     "verified": false
+    }
+   },
+   "halls": "",
+   "organizer": "上海励闻展览服务有限公司",
+   "official_type": "涉外经济技术展",
+   "website": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=07d55d2f-2efe-4db6-a716-46606e493db6",
+   "website_kind": "filing",
+   "kind": "展览排期",
+   "source": "GOV",
+   "status": "upcoming",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "GOV-aa5bfdf010",
+   "name": "2027上海国际船舶工业与深海极地展览会",
+   "start": "2027-07-07",
+   "end": "2027-07-09",
+   "venue": "上海新国际博览中心",
+   "venue_short": "新国际",
+   "district": "浦东新区",
+   "category": "工业制造",
+   "topics": [],
+   "featured": false,
+   "featured_tag": "",
+   "admit": {
+    "level": "public",
+    "kind": "预登记免费",
+    "summary": "免费，提前实名预登记最省事；现场凭身份证原件入场。",
+    "how": "专业展惯例：提前在官网或公众号实名预登记可免费入场，现场凭身份证原件核验；未预登记可能需买现场票或无法入场",
+    "where": "微信公众号「上海国际船舶工业与深海极地展览会」",
+    "steps": "微信搜公众号「上海国际船舶工业与深海极地展览会」→ 关注 → 菜单「观众预登记」",
+    "deadline": "",
+    "fee": "",
+    "verified": false,
+    "channels": [
+     {
+      "name": "观众预登记",
+      "who": "行业观众 / 一般观众",
+      "where": "微信公众号「上海国际船舶工业与深海极地展览会」",
+      "window": "开展前 1–2 个月开放，开展前 1–3 天截止",
+      "steps": "",
+      "note": "预登记免费；逾期未登记可能需买现场票，热门展甚至会限流不让进",
+      "deadline": "",
+      "state": "",
+      "wechat": {
+       "name": "上海国际船舶工业与深海极地展览会",
+       "type": "公众号",
+       "verified": false
+      }
+     }
+    ],
+    "wechat": {
+     "name": "上海国际船舶工业与深海极地展览会",
+     "type": "公众号",
+     "verified": false
+    }
+   },
+   "halls": "",
+   "organizer": "上海励闻展览服务有限公司",
+   "official_type": "涉外经济技术展",
+   "website": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=aae4f62d-5178-425a-b92f-be725ef9aebc",
+   "website_kind": "filing",
+   "kind": "展览排期",
+   "source": "GOV",
+   "status": "upcoming",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "GOV-f4a365ebbd",
+   "name": "2027第十届上海国际航空航天技术与设备展览会",
+   "start": "2027-07-07",
+   "end": "2027-07-09",
+   "venue": "上海新国际博览中心",
+   "venue_short": "新国际",
+   "district": "浦东新区",
+   "category": "科技互联网",
+   "topics": [],
+   "featured": false,
+   "featured_tag": "",
+   "admit": {
+    "level": "public",
+    "kind": "预登记免费",
+    "summary": "免费，提前实名预登记最省事；现场凭身份证原件入场。",
+    "how": "专业展惯例：提前在官网或公众号实名预登记可免费入场，现场凭身份证原件核验；未预登记可能需买现场票或无法入场",
+    "where": "微信公众号「上海国际航空航天技术与设备展览会」",
+    "steps": "微信搜公众号「上海国际航空航天技术与设备展览会」→ 关注 → 菜单「观众预登记」",
+    "deadline": "",
+    "fee": "",
+    "verified": false,
+    "channels": [
+     {
+      "name": "观众预登记",
+      "who": "行业观众 / 一般观众",
+      "where": "微信公众号「上海国际航空航天技术与设备展览会」",
+      "window": "开展前 1–2 个月开放，开展前 1–3 天截止",
+      "steps": "",
+      "note": "预登记免费；逾期未登记可能需买现场票，热门展甚至会限流不让进",
+      "deadline": "",
+      "state": "",
+      "wechat": {
+       "name": "上海国际航空航天技术与设备展览会",
+       "type": "公众号",
+       "verified": false
+      }
+     }
+    ],
+    "wechat": {
+     "name": "上海国际航空航天技术与设备展览会",
+     "type": "公众号",
+     "verified": false
+    }
+   },
+   "halls": "",
+   "organizer": "上海励闻展览服务有限公司",
+   "official_type": "涉外经济技术展",
+   "website": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=2c897986-b4f2-48df-845f-dcc5a46c5c7c",
+   "website_kind": "filing",
+   "kind": "展览排期",
+   "source": "GOV",
+   "status": "upcoming",
+   "first_seen": "2026-12-16"
   },
   {
    "id": "GOV-30b41f96cf",
@@ -2892,7 +3387,8 @@
    "website_kind": "filing",
    "kind": "展览排期",
    "source": "GOV",
-   "status": "upcoming"
+   "status": "upcoming",
+   "first_seen": "2026-12-14"
   },
   {
    "id": "GOV-1ab9b8db7a",
@@ -2946,7 +3442,8 @@
    "website_kind": "filing",
    "kind": "展览排期",
    "source": "GOV",
-   "status": "upcoming"
+   "status": "upcoming",
+   "first_seen": "2026-12-14"
   },
   {
    "id": "GOV-d6841d3008",
@@ -3000,7 +3497,8 @@
    "website_kind": "filing",
    "kind": "展览排期",
    "source": "GOV",
-   "status": "upcoming"
+   "status": "upcoming",
+   "first_seen": "2026-12-14"
   },
   {
    "id": "GOV-fe849d810c",
@@ -3056,7 +3554,8 @@
    "website_kind": "filing",
    "kind": "展览排期",
    "source": "GOV",
-   "status": "upcoming"
+   "status": "upcoming",
+   "first_seen": "2026-12-14"
   },
   {
    "id": "GOV-7990d5bc80",
@@ -3110,7 +3609,8 @@
    "website_kind": "filing",
    "kind": "展览排期",
    "source": "GOV",
-   "status": "upcoming"
+   "status": "upcoming",
+   "first_seen": "2026-12-14"
   },
   {
    "id": "GOV-f8769b99e8",
@@ -3164,7 +3664,8 @@
    "website_kind": "filing",
    "kind": "展览排期",
    "source": "GOV",
-   "status": "upcoming"
+   "status": "upcoming",
+   "first_seen": "2026-11-25"
   },
   {
    "id": "GOV-370c8d0a9c",
@@ -3218,7 +3719,8 @@
    "website_kind": "filing",
    "kind": "展览排期",
    "source": "GOV",
-   "status": "upcoming"
+   "status": "upcoming",
+   "first_seen": "2026-11-25"
   }
  ]
 }
