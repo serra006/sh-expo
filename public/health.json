@@ -1,14 +1,14 @@
 {
  "ok": true,
- "checked_at": "2026-12-22 10:48:42",
- "version": "b8091c8686eb",
- "count": 80,
+ "checked_at": "2026-12-23 09:32:44",
+ "version": "afb015c7af5c",
+ "count": 83,
  "calendar_count": 10,
- "new_count": 3,
+ "new_count": 4,
  "removed_count": 1,
  "expired_dropped": 0,
  "sources": {
-  "GOV": 68,
+  "GOV": 71,
   "NECC": 1,
   "DEV": 12
  },
