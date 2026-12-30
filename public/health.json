@@ -1,15 +1,15 @@
 {
  "ok": true,
- "checked_at": "2026-12-30 09:00:28",
- "version": "2160ed0633dc",
- "count": 96,
+ "checked_at": "2026-12-30 10:01:26",
+ "version": "ce5843efb10d",
+ "count": 102,
  "calendar_count": 11,
- "new_count": 3,
+ "new_count": 6,
  "removed_count": 0,
  "expired_dropped": 0,
  "sources": {
-  "GOV": 80,
+  "GOV": 86,
   "DEV": 16
  },
- "publish": "跳过（--no-upload）"
+ "publish": "跳过（未配置 R2 环境变量）"
 }
