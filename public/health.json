@@ -1,15 +1,15 @@
 {
  "ok": true,
- "checked_at": "2026-12-30 08:20:50",
- "version": "d54563bfc4d7",
- "count": 93,
- "calendar_count": 10,
- "new_count": 26,
- "removed_count": 11,
+ "checked_at": "2026-12-30 09:00:28",
+ "version": "2160ed0633dc",
+ "count": 96,
+ "calendar_count": 11,
+ "new_count": 3,
+ "removed_count": 0,
  "expired_dropped": 0,
  "sources": {
   "GOV": 80,
-  "DEV": 13
+  "DEV": 16
  },
  "publish": "跳过（--no-upload）"
 }

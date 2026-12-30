@@ -69,7 +69,8 @@
    },
    "intro": "新华网和上海开源信息技术协会主办的开源产业年度会，主论坛半天：主题报告覆盖大模型、算力、平台、车用操作系统和 RISC-V，还有成果发布和一场 RISC-V 生态圆桌；约 300 人规模，主管部门、开源生态企业、高校与转型企业都会到场。下午另设智能汽车开源生态分会场（嘉定云上智行），讲 AI Coding 怎么进车机大屏和座舱软件。适合关心国产开源底座、RISC-V 与车用 OS 的开发者，偏产业与生态视角而非代码实操。",
    "note": "主论坛在浦东张江科学会堂，同一天下午的智能汽车分会场在嘉定云上智行，两地相隔较远需二选一。",
-   "verified_at": "2026-12-30"
+   "verified_at": "2026-12-30",
+   "scope": "上海"
   },
   {
    "id": "DEV-ent-spark-20270107",
@@ -132,7 +133,8 @@
    },
    "intro": "上海蝉汇科技办的文娱 AIGC 行业大会，两天议程从算力与数据底座、IP 正版化，到智能 NPC 跃迁、AI 短剧工业化量产、世界模型和云游戏，再到内容评估、智能投流与出海合规；40+ 报告，来的机构包括腾讯视频、MiniMax、FunPlus、恺英网络、掌阅、巨日禄、即梦、可灵等。两天下午都有并行工作坊，按影视短剧、游戏、交互分赛道做实操拆解。适合做游戏 AI、多模态与内容生成的开发者，偏行业应用与落地，不是底层模型技术场。",
    "note": "免费票是「AI 文娱直通车」且需审核，名额有限；活动行标明不支持退款。1/7-1/8 与灵境 Codex 工作坊、源点 ORIGIN 杭州站撞期。",
-   "verified_at": "2026-12-30"
+   "verified_at": "2026-12-30",
+   "scope": "上海"
   },
   {
    "id": "DEV-gongfu-sh-20270107",
@@ -202,7 +204,8 @@
    },
    "intro": "上海市工业互联网协会的年度工业 AI 大会，落在静安市北高新的老厂房（新业坊），三天 11 个板块：主论坛与开幕式由院长、链主企业决策者和一线 CIO 同台定调，另有工赋学院课程发布、航空航天专场、AI+制造产品发布、先进制造项目路演和展区，预计 4000+ 工业人到场。适合关心「AI 进工厂怎么落」的人，议题偏战略、场景与交付，不是模型和 coding 的技术细节。",
    "note": "产业向大会，不是纯开发者场；报名只能扫协会公众号推文里的二维码，日程仍在共创，以协会公布为准。路演/展位报名表已于 12-20 24:00 截止，参会报名通道仍开放。1/9 另设「组织与人才分论坛」（活动行有独立报名页）与「工业 FDE 先锋论坛」。",
-   "verified_at": "2026-12-21"
+   "verified_at": "2026-12-21",
+   "scope": "上海"
   },
   {
    "id": "DEV-codex-game-20270108",
@@ -264,7 +267,8 @@
    },
    "intro": "灵境游戏 COO 何景旭带的小班实操课：两小时里从玩家的一次选择出发，把核心玩法、规则和反馈说清楚，再用 Codex 把它们拆成能逐项执行、逐项验收的开发任务，最后带走一份游戏策划案和一套可复用的 Codex 游戏开发工作流；顺带讲清楚对话式 AI 和能读懂项目、改文件、查结果的 Agent 差在哪，以及 AI 越改越乱、任务跑偏时怎么纠。适合有游戏点子但不知道怎么开工的个人开发者、小团队，以及想给 Codex 用法立规矩的策划/程序。",
    "note": "需自带电脑，限额 30 人；属于游戏策划+工作流课程，不是 Codex 编程教学课。1/8 下午同时有亚太文娱 AI 火花大会（全天）和杭州源点 ORIGIN（13:30-16:30）。",
-   "verified_at": "2026-12-30"
+   "verified_at": "2026-12-30",
+   "scope": "上海"
   },
   {
    "id": "DEV-origin-hz-20270108",
@@ -336,7 +340,8 @@
    },
    "intro": "DataFun 等办的 Data+AI 技术巡展杭州站，主题「从 Data 到 Agent 落地的完整链路」。5 位一线专家按链路拆：由美智能讲企业级本体构建与语义层、观远数据讲从问数到决策智能、小红书 Agent Harness 工程师讲 Codex/OpenClaw 到 Personal Agent 的架构和 Proactive Agent 怎么记住长期委托、蚂蚁密算讲可信智能体在产线的安全边界、浙江数字医疗卫生技术研究院讲医学本体知识底座。只讲生产环境和工程取舍，适合做数据平台、语义层、Agent 基础设施的开发者；从上海坐高铁到杭州约 1 小时。",
    "note": "报名只有公众号二维码，没有网页表单；1/8 下午与上海亚太文娱 AI 火花大会（全天）、灵境 Codex 工作坊（15:30）撞期。",
-   "verified_at": "2026-12-30"
+   "verified_at": "2026-12-30",
+   "scope": "周边"
   },
   {
    "id": "DEV-hurdle-conf-20270109",
@@ -399,7 +404,8 @@
    },
    "intro": "跨栏 Hurdle Club 的年度实践大会，小而精（限 50 人）：从他们过去一年 20 多场 AI 工坊里回看大家把 AI 用进实际工作最常卡在哪，然后分企业、创业、个人三层讲案例——易达客 CEO 曹督军讲 FDE（前沿部署工程师）怎么进业务流程，并拆解一家大型跨国集团的 AI 项目分工变化；张彬讲一人公司把 AI 应用卖到海外 140 万+ 注册；Karen 讲把经验做成产品。适合想听真实落地过程而不是概念的人。",
    "note": "偏实践与创业分享，不是底层技术课；1/9 下午与 AI Memory 黑客松（14:00）、腾讯云×Federation 深圳沙龙（14:00）完全撞期。",
-   "verified_at": "2026-12-30"
+   "verified_at": "2026-12-30",
+   "scope": "上海"
   },
   {
    "id": "DEV-memory-hack-20270109",
@@ -461,7 +467,8 @@
    },
    "intro": "T Salon 的 AI 记忆主题黑客松上海站：先听 1 小时 Lightning Talk（记忆张量 MemTensor 现场演示 Agent 怎么靠 Project Memory 接手别人的项目并放出 API 额度），再用 90 分钟给一个做了一半的项目装上持久记忆，换个模型或隔几个月看它还能不能接着说；最后展示、投票、现场颁奖。观察员里有独立开发者铁锤人（lxfater）和 AI 博主实践哥 Li，现场有技术支持，报名后可领 MemOS Cloud 免费 API 额度。适合做 Agent 记忆、上下文工程和 Vibe Coding 的开发者，也欢迎只来看 Demo 的围观票。",
    "note": "1/9 下午同时与 AI 跨栏大会（13:00-18:00）、腾讯云×Federation 深圳沙龙（14:00）撞期，只能挑一场。",
-   "verified_at": "2026-12-30"
+   "verified_at": "2026-12-30",
+   "scope": "上海"
   },
   {
    "id": "DEV-tencent-fed-sz-20270109",
@@ -524,7 +531,8 @@
    },
    "intro": "腾讯云和开发者社区 Federation China 在深圳办的具身智能小场（限 60 人、审核制）：上半场从腾讯投资视角和中科院香港创新研究院张云波教授的 Physical RSI 讲前沿，下半场把腾讯云的工程底座摊开——存储团队讲具身智能数据飞轮、TI-ONE 讲训推一体平台、大数据团队讲海量数据处理，再配两个真实场景：Openroboto 讲机器人从数据采集到进工厂部署，智伴贝塔讲 AI Agent 在银发家庭从陪伴到服务。适合关注具身智能数据、训练推理和落地的人。",
    "note": "限 60 人、审核制，地点只写到「深圳」审核通过后才通知；1/9 下午与上海两场撞期。",
-   "verified_at": "2026-12-30"
+   "verified_at": "2026-12-30",
+   "scope": "全国"
   },
   {
    "id": "DEV-agent-forum-sz-20270110",
@@ -586,7 +594,8 @@
    },
    "intro": "火山引擎 ADG 社区深圳社区办的智能体论坛，免费限 800 人：主论坛半天讲个人与企业 Agent 落地、Agentic Coding 案例、多 Agent 应用和安全治理；另开跨境电商分论坛，讲 Agent 怎么接选品、文案、投放、客服和独立站内容批量生成；场外有四大展区能上手——火山引擎的开源工具包、飞书 + 豆包的办公流水线、端侧 Agent 实机和机械臂。适合做 Agent 应用、想看出海场景落地的开发者。",
    "note": "官方注明议程为拟定、以现场为准；跨境分论坛偏电商出海。1/10 在深圳，从上海当天往返较赶。",
-   "verified_at": "2026-12-30"
+   "verified_at": "2026-12-30",
+   "scope": "全国"
   },
   {
    "id": "DEV-modelscope-aiht-20270111",
@@ -649,7 +658,8 @@
    },
    "intro": "魔搭社区第二届 AI 公开赛，线上免费，1-3 人一队。8 大方向 27 道真题由 vLLM、SGLang、LlamaFactory、OpenBMB、Google LiteRT、HKUDS 等开源社区出题：异构算力、投机解码与后训练、推理经济性、递归自我改进、Personal Agent、AI for Science、端侧 AI、大模型数据。两个月里跟一线 Maintainer 拆瓶颈、写实现、做可复现验证，作品要同步开源到魔搭与 GitHub；3 月上旬交付，3 月下旬总决赛答辩。适合愿意投入两个月做硬核开源作品的工程师和学生。",
    "note": "线上赛不占线下行程，但报名只剩 1/10 18:00 前且要先选好课题；投入强度大，不适合只想要两天 Demo 的人。",
-   "verified_at": "2026-12-30"
+   "verified_at": "2026-12-30",
+   "scope": "线上"
   },
   {
    "id": "DEV-openagi-google-20270114",
@@ -710,7 +720,73 @@
    },
    "intro": "Sentient 与 Google 在上海环球金融中心 60 层办的 Open AGI 开发者日，2027 年第一场 Builder 聚会。开场由 Sentient APAC 与 Google 做 Keynote，接着是五个项目 Demo：Hyper3D、Agnes.ai、Simplex AI、志丞科技和 Deel；圆桌围绕开源 AGI、Agent 基础设施、AI 应用落地与创业投融资展开，最后留一个多小时自由交流。场地在陆家嘴 Google 办公室，报名走 Luma，先报名先锁座。",
    "note": "在 Google 上海办公室，地点特殊名额紧；报名走 Luma，扫码进交流群。",
-   "verified_at": "2026-12-21"
+   "verified_at": "2026-12-21",
+   "scope": "上海"
+  },
+  {
+   "id": "DEV-elastic-bj-20270116",
+   "name": "2027 Elastic Meetup 北京站",
+   "subtitle": "Elastic × 腾讯 × 智锦绣 · Agent 上下文、记忆治理、Jina Reader 与腾讯云 ES · 免费",
+   "start": "2027-01-16",
+   "end": "2027-01-16",
+   "time_text": "13:30 – 18:00（13:30 入场）",
+   "venue": "北京海淀 · 学院路街道静淑苑路全球创新社区一层 Youth Vibe 大学生（青年）就业创业中心",
+   "venue_short": "Youth Vibe 海淀",
+   "address": "北京市海淀区学院路街道静淑苑路全球创新社区一层",
+   "district": "海淀区",
+   "city": "北京",
+   "scope": "全国",
+   "category": "开发者大会",
+   "kind_type": "dev",
+   "topics": [
+    "AI",
+    "搜索",
+    "Agent",
+    "Elasticsearch",
+    "MCP",
+    "RAG"
+   ],
+   "featured": false,
+   "featured_tag": "",
+   "organizer": "Elastic、腾讯、智锦绣",
+   "website": "https://www.huodongxing.com/event/4887569086600",
+   "website_kind": "official",
+   "kind": "开发者活动",
+   "source": "DEV",
+   "halls": "",
+   "official_type": "",
+   "admit": {
+    "level": "public",
+    "kind": "免费需报名（活动行）",
+    "summary": "免费，席位有限需先报名；报名成功后按页面提示扫码加工作人员（注明「参加北京线下 meetup」）进群。",
+    "how": "活动行页点「立即报名」，免费；报名后扫码加工作人员进群，场地席位有限务必先报名",
+    "where": "活动行（huodongxing.com/event/4887569086600）",
+    "steps": "活动行报名页 → 立即报名 → 保存凭证 → 扫码加工作人员进群",
+    "deadline": "",
+    "fee": "免费",
+    "verified": true,
+    "channels": [
+     {
+      "name": "活动行免费报名",
+      "who": "做搜索、RAG、Agent 记忆层、数据接入的工程师与架构师",
+      "where": "活动行",
+      "window": "报名中，席位有限",
+      "steps": "活动行报名页 → 立即报名 → 扫码加工作人员进群",
+      "note": "13:30 入场；14:00 刘晓国（Elastic 社区首席布道师）《Elastic：为数据驱动的智能体提供相关上下文》，讲 Agent Builder 用 MCP / A2A 集成 agents；15:10 孟一凡《记忆不是检索，是治理：Personal Agent 时代的 Elasticsearch 记忆层》；15:50 茶歇合影；16:10 王彦龙（Jina AI by Elastic）《通过 Document Extraction 和 Jina Reader 处理常见数据接入复杂场景》；16:50 腾讯云 ES 搜索智能化升级；17:30 抽奖。",
+      "deadline": "",
+      "state": "",
+      "wechat": null
+     }
+    ],
+    "wechat": null
+   },
+   "signup": {
+    "url": "https://www.huodongxing.com/event/4887569086600",
+    "label": "活动行免费报名"
+   },
+   "intro": "Elastic 官方社区在北京的线下技术场，联合腾讯、智锦绣办。四场分享都围绕「Agent 的记忆与上下文」：Elastic 首席布道师刘晓国讲 Agent Builder 怎么用 MCP/A2A 搭 agents；孟一凡讲 Personal Agent 时代 ES 作为可审计、可回滚记忆层的治理思路；Jina AI 王彦龙讲 Document Extraction + Jina Reader 处理复杂数据接入；腾讯云讲 ES 搜索智能化升级。小而精的工程师场，适合做搜索、RAG、Agent 记忆与数据接入的人；从上海去北京高铁约 4.5 小时。",
+   "note": "活动行页显示已有 120+ 人报名；场地席位有限，先报名再进群。",
+   "verified_at": "2026-12-30"
   },
   {
    "id": "DEV-ventured-hack-20270119",
@@ -773,6 +849,137 @@
    },
    "intro": "VentureD 和港科大上海产教融合中心办的 48 小时线下黑客松，主题「AGENT FOR THE REAL WORLD」。三条赛道都能拿真家伙开干：硬件赛道用 TiDB Link 做硬件输入→任务处理→设备反馈的智能硬件原型（随身助理、智能穿戴、智能家居），TiDB 原厂工程师驻场、提供硬件套件和无限 Token；未来空间赛道用 INMO Future 做学习/居住/城市微空间方案；生物医疗赛道用德适 iMed-6.0 或智诊 WiseDiagV3 做医学影像分析、智能导诊、慢病管理。每个赛道第一名直通港科大百万奖金创业大赛上海赛区复赛。报名走腾讯问卷，免费。",
    "note": "在徐汇的港科大上海中心（北扬），1/19-21 是周二到周四，需请假；此前两周因找不到报名入口没收录，本周已通过观猹页面核实到腾讯问卷报名表。",
+   "verified_at": "2026-12-30",
+   "scope": "上海"
+  },
+  {
+   "id": "DEV-aliyun-db-20270121",
+   "name": "2027 阿里云数据库峰会",
+   "subtitle": "阿里云瑶池数据库 · 让数据更好用，让 Agent 更能干 · Agent Native 全栈数据底座 · 免费",
+   "start": "2027-01-21",
+   "end": "2027-01-21",
+   "time_text": "09:00 – 17:30",
+   "venue": "北京朝阳 · 嘉瑞文化中心",
+   "venue_short": "嘉瑞文化中心",
+   "address": "北京市朝阳区嘉瑞文化中心",
+   "district": "朝阳区",
+   "city": "北京",
+   "scope": "全国",
+   "category": "开发者大会",
+   "kind_type": "dev",
+   "topics": [
+    "AI",
+    "数据库",
+    "Agent",
+    "ApsaraLakebase",
+    "Data Agent",
+    "AI Infra"
+   ],
+   "featured": true,
+   "featured_tag": "Agent Native 数据底座",
+   "organizer": "阿里云瑶池数据库",
+   "website": "https://www.huodongxing.com/event/6892719840300",
+   "website_kind": "official",
+   "kind": "开发者活动",
+   "source": "DEV",
+   "halls": "",
+   "official_type": "",
+   "admit": {
+    "level": "public",
+    "kind": "免费需报名（活动行 / 官网表单）",
+    "summary": "免费；活动行页与阿里云官网表单（hd.aliyun.com/form/9663）都能报名，主论坛、分论坛与互动展区向所有报名者开放；五场闭门会是定向邀请。",
+    "how": "活动行页点「立即报名」，或从阿里云开发者社区推文点链接走官网表单 hd.aliyun.com/form/9663；闭门会需定向邀请，普通报名参加主论坛 + 分论坛 + 展区",
+    "where": "活动行（huodongxing.com/event/6892719840300）/ 阿里云官网表单 hd.aliyun.com/form/9663",
+    "steps": "活动行报名页 → 立即报名 → 保存电子票；或打开官网表单填信息提交",
+    "deadline": "",
+    "fee": "免费（到场可领幸运刮刮卡，限前 300 名）",
+    "verified": true,
+    "channels": [
+     {
+      "name": "活动行免费报名",
+      "who": "做数据库、数据平台、Agent 上下文与 RAG/记忆层的开发者与架构师",
+      "where": "活动行",
+      "window": "报名中，免费",
+      "steps": "活动行报名页 → 立即报名 → 保存电子票",
+      "note": "主论坛自底向上拆 Agent-Native 全栈数据平台：算力底座、ApsaraLakebase、Agent Context、Data Agent，现场首发新品；两场分论坛「Database for Agent」与「Database as an Agent」，从架构演进到结果交付并配动手实践；五场闭门会（具身、金融+FDE、基础大模型、国际、政企）定向邀请；互动展区全部开放，真实链路现场可跑。",
+      "deadline": "",
+      "state": "",
+      "wechat": null
+     }
+    ],
+    "wechat": null
+   },
+   "signup": {
+    "url": "https://www.huodongxing.com/event/6892719840300",
+    "label": "活动行免费报名"
+   },
+   "intro": "阿里云数据库年度产品技术峰会（前身 PolarDB 开发者大会，已办 4 届），今年主题「Agent Native」：首次完整解构面向 Agent 的全栈数据底座——算力底座、ApsaraLakebase、Agent Context、Data Agent，并首发新品。设两场分论坛（Database for Agent / Database as an Agent，配动手实践）和可上手跑的互动展区；另有五场闭门会为定向邀请。适合做数据库内核、数据平台、Agent 上下文/记忆层与 AI Infra 的工程师。",
+   "note": "活动行主办方为「阿里云瑶池数据库」，免费；若活动行约满，官网表单 hd.aliyun.com/form/9663 是备用入口。",
+   "verified_at": "2026-12-30"
+  },
+  {
+   "id": "DEV-tritonnext-20270122",
+   "name": "2027 TritonNext 技术大会",
+   "subtitle": "众智 FlagOS 社区 × 中关村人工智能开源联盟 · 超越 Triton · 跨越架构 · 面向 AI 的开放计算 · 免费",
+   "start": "2027-01-22",
+   "end": "2027-01-23",
+   "time_text": "01-22 08:30 签到，09:00 – 18:00；01-23 09:00 – 12:00",
+   "venue": "北京海淀 · 中关村国家自主创新示范区会议中心（颐和厅 / 静明厅 / 万春厅）",
+   "venue_short": "中关村示范区会议中心",
+   "address": "北京市海淀区中关村国家自主创新示范区会议中心（具体入场地点以会务通知为准）",
+   "district": "海淀区",
+   "city": "北京",
+   "scope": "全国",
+   "category": "开发者大会",
+   "kind_type": "dev",
+   "topics": [
+    "AI",
+    "编译器",
+    "Triton",
+    "FlagOS",
+    "异构计算",
+    "大模型推理"
+   ],
+   "featured": true,
+   "featured_tag": "AI 编译器开放计算",
+   "organizer": "众智 FlagOS 社区、中关村人工智能开源联盟",
+   "website": "https://www.bagevent.com/event/TritonNext2027",
+   "website_kind": "official",
+   "kind": "开发者活动",
+   "source": "DEV",
+   "halls": "",
+   "official_type": "",
+   "admit": {
+    "level": "public",
+    "kind": "免费需报名（百格活动）",
+    "summary": "免费，观众票 ¥0，报名页显示「报名中」；票面截止 2027-01-23 12:00，预计近千名开发者。",
+    "how": "打开百格报名页点「立即报名」，选免费观众票，填信息提交即可",
+    "where": "百格活动（bagevent.com/event/TritonNext2027）",
+    "steps": "百格报名页 → 立即报名 → 选观众票（¥0）→ 填信息提交",
+    "deadline": "2027-01-23",
+    "fee": "免费（观众票 ¥0）",
+    "verified": true,
+    "channels": [
+     {
+      "name": "百格观众票免费报名",
+      "who": "AI 编译器、算子、推理系统、芯片与系统软件方向的开发者、研究者与高校师生",
+      "where": "百格活动",
+      "window": "报名中，免费观众票，票面截止 2027-01-23 12:00",
+      "steps": "百格报名页 → 立即报名 → 选观众票（¥0）→ 提交",
+      "note": "两天议程：Keynote 有智源副院长林咏华发布 FlagOS 2.3、SGLang 1.0 分享；五个平行论坛覆盖跨芯片编译（LLVM 到 Triton）、工具与平台、FlagOS 端侧应用、MaaS 与 Token 工厂、AI for AI System；实操工作坊含「现场手写 Triton 融合算子，在 RISC-V K3 上跑通端侧模型推理」「Agent 时代的 Megakernel 编译器」「Triton × 量子模拟」；另有 FlagOS 算子赏金挑战赛线下黑客松。讲者来自智源、LLVM 基金会、中科院计算所/软件所、复旦、澎峰科技、趋境科技、进迭时空、云天励飞等。",
+      "deadline": "2027-01-23",
+      "state": "",
+      "wechat": null
+     }
+    ],
+    "wechat": null
+   },
+   "signup": {
+    "url": "https://www.bagevent.com/event/TritonNext2027",
+    "label": "百格活动免费报名"
+   },
+   "intro": "众智 FlagOS 社区办的 AI 编译器与异构计算开放大会，两天、近千人规模。Keynote 由智源副院长林咏华拆 FlagOS 2.3，第二天讲 SGLang 1.0；五个平行论坛覆盖跨芯片编译（LLVM 到 Triton）、工具与平台、FlagOS 端侧应用、MaaS 与 Token 工厂、AI for AI System；还设实操工作坊（手写 Triton 融合算子在 RISC-V K3 跑通端侧推理、Megakernel 编译器、Triton × 量子模拟）和 FlagOS 算子赏金线下黑客松。适合做 AI 编译器、算子、推理系统与国产算力适配的硬核开发者。",
+   "note": "北京海淀，从上海过去高铁约 4.5–5 小时，需安排住宿；免费观众票，票面报名截止 2027-01-23 12:00。",
    "verified_at": "2026-12-30"
   },
   {
@@ -834,7 +1041,8 @@
    },
    "intro": "上海 AI 实验室、上海交大、沐曦与中国光华科技基金会联合办的 AI for Science 冬令营，不是听课型：报名后先在线自学 Science-Agent-Lab 课程、在 issue 区交作业，再按作业选拔约 40 人进 1 月 23–27 日在交大闵行的线下营。五个方向——抗体设计、药物筛选、材料模拟、汽车气动优化、气象预报，要求用科学模型、科研 Agent 与国产 GPU 从方案设计、基线跑通做到对照实验、复现与成果路演；营期食宿与教学算力由主办方提供。",
    "note": "报名 2027-01-03 23:59 截止，先报名再交作业，作业是入选主要依据；线下只招约 40 人，企业开发者约占 20%，要能全程 5 天到场。",
-   "verified_at": "2026-12-14"
+   "verified_at": "2026-12-14",
+   "scope": "上海"
   }
  ],
  "calendar": [
@@ -947,6 +1155,17 @@
    "note": "学术向，往年 10 月办，举办城市每年轮换，参会需注册费。2027 年城市与日期待公布。",
    "url": null,
    "wechat": "中国计算机学会"
+  },
+  {
+   "name": "摩尔线程 MUSA 开发者大会（MDC）",
+   "month": 12,
+   "month_text": "12 月",
+   "city": "北京 · 海淀",
+   "org": "摩尔线程",
+   "scope": "外地",
+   "note": "2026 年 12 月 29–30 日在北京中关村国际创新中心办完，发布 S6000 智算卡与「庐山」系列显卡。往届双日通票 ¥188、单日票 ¥68，报名通常在会前 1 天截止（2026 年为 12-28 23:59）。2027 年日期待公布。",
+   "url": "https://mdc.mthreads.com",
+   "wechat": null
   }
  ]
 }
