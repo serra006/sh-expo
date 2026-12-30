@@ -1,138 +1,13 @@
 {
- "updated": "2026-12-21 08:35:04",
+ "updated": "2026-12-29 11:51:20",
  "city": "上海",
- "count": 66,
+ "count": 80,
  "raw_sources": {
-  "GOV": 135,
+  "GOV": 149,
   "NECC": 574,
   "SNIEC": 29
  },
  "events": [
-  {
-   "id": "GOV-bca68ff70c",
-   "name": "2026第十六届上海珠宝首饰玉石交易会",
-   "start": "2026-12-18",
-   "end": "2026-12-21",
-   "venue": "上海世贸商城展览馆",
-   "venue_short": "世贸商城",
-   "district": "长宁区",
-   "category": "文化创意",
-   "topics": [
-    "时尚纺织"
-   ],
-   "featured": false,
-   "featured_tag": "",
-   "admit": {
-    "level": "public",
-    "kind": "预登记免费",
-    "summary": "免费，提前实名预登记最省事；现场凭身份证原件入场。",
-    "how": "专业展惯例：提前在官网或公众号实名预登记可免费入场，现场凭身份证原件核验；未预登记可能需买现场票或无法入场",
-    "where": "微信公众号「上海珠宝首饰玉石交易会」",
-    "steps": "微信搜公众号「上海珠宝首饰玉石交易会」→ 关注 → 菜单「观众预登记」",
-    "deadline": "",
-    "fee": "",
-    "verified": false,
-    "channels": [
-     {
-      "name": "观众预登记",
-      "who": "行业观众 / 一般观众",
-      "where": "微信公众号「上海珠宝首饰玉石交易会」",
-      "window": "开展前 1–2 个月开放，开展前 1–3 天截止",
-      "steps": "",
-      "note": "预登记免费；逾期未登记可能需买现场票，热门展甚至会限流不让进",
-      "deadline": "",
-      "state": "",
-      "wechat": {
-       "name": "上海珠宝首饰玉石交易会",
-       "type": "公众号",
-       "verified": false
-      }
-     }
-    ],
-    "wechat": {
-     "name": "上海珠宝首饰玉石交易会",
-     "type": "公众号",
-     "verified": false
-    }
-   },
-   "halls": "",
-   "organizer": "上海博之泰会展有限公司",
-   "official_type": "国内展",
-   "website": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=1c932e55-c81f-4083-beb7-83597dbd6786",
-   "website_kind": "filing",
-   "kind": "展览排期",
-   "source": "GOV",
-   "status": "ongoing",
-   "first_seen": "2026-11-25"
-  },
-  {
-   "id": "GOV+NECC-b4a046aa5e",
-   "name": "2026上海动漫文化博览会",
-   "start": "2026-12-26",
-   "end": "2026-12-27",
-   "venue": "国家会展中心（上海）",
-   "venue_short": "国展中心",
-   "district": "青浦区",
-   "category": "文化创意",
-   "topics": [
-    "动漫游戏",
-    "文创艺术"
-   ],
-   "featured": false,
-   "featured_tag": "",
-   "admit": {
-    "level": "public",
-    "kind": "购票入场",
-    "summary": "面向大众售票，建议提前买，现场可能限流。",
-    "how": "面向大众，需购票入场；优先走主办方公众号购票，其次大麦、猫眼",
-    "where": "微信公众号「上海动漫文化博览会」",
-    "steps": "微信搜公众号「上海动漫文化博览会」→ 关注 → 菜单「购票」",
-    "deadline": "",
-    "fee": "",
-    "verified": false,
-    "channels": [
-     {
-      "name": "门票",
-      "who": "所有人",
-      "where": "微信公众号「上海动漫文化博览会」",
-      "window": "开展前 1–2 个月开售",
-      "steps": "",
-      "note": "热门场次会提前售罄；也可在大麦、猫眼搜展会名比价",
-      "deadline": "",
-      "state": "",
-      "wechat": {
-       "name": "上海动漫文化博览会",
-       "type": "公众号",
-       "verified": false
-      }
-     }
-    ],
-    "wechat": {
-     "name": "上海动漫文化博览会",
-     "type": "公众号",
-     "verified": false
-    }
-   },
-   "halls": "1.1H、2.1H、3H、4.1H、5.1H、6.1H、7.1H、8.1H、NH",
-   "organizer": "上海摩都文化传播有限公司 上海大世界文化运营有限公司,上海贸促展览展示有限公司,上海摩都会展有限公司",
-   "official_type": "国内展",
-   "website": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=7de36e37-4316-469e-9686-af8a98c8a01c",
-   "website_kind": "filing",
-   "kind": "展览排期",
-   "source": "GOV+NECC",
-   "status": "upcoming",
-   "tickets": [
-    {
-     "name": "大麦",
-     "url": "https://search.damai.cn/search.htm?keyword=%E4%B8%8A%E6%B5%B7%E5%8A%A8%E6%BC%AB%E6%96%87%E5%8C%96"
-    },
-    {
-     "name": "活动行",
-     "url": "https://www.huodongxing.com/search?keyword=%E4%B8%8A%E6%B5%B7%E5%8A%A8%E6%BC%AB%E6%96%87%E5%8C%96"
-    }
-   ],
-   "first_seen": "2026-11-25"
-  },
   {
    "id": "GOV-d59f7281c5",
    "name": "2027第45届上海珠宝首饰暨矿物宝石展览会",
@@ -188,7 +63,7 @@
    "kind": "展览排期",
    "source": "GOV",
    "status": "upcoming",
-   "first_seen": "2026-12-15"
+   "first_seen": "2026-12-21"
   },
   {
    "id": "GOV-5a3b1f5bca",
@@ -298,7 +173,7 @@
    "kind": "展览排期",
    "source": "GOV",
    "status": "upcoming",
-   "first_seen": "2026-12-15"
+   "first_seen": "2026-12-21"
   },
   {
    "id": "GOV-e36f11d05c",
@@ -356,6 +231,61 @@
    "first_seen": "2026-11-25"
   },
   {
+   "id": "GOV-930c14a683",
+   "name": "2027华夏家博会春季展",
+   "start": "2027-03-05",
+   "end": "2027-03-07",
+   "venue": "上海世博展览馆",
+   "venue_short": "世博展览馆",
+   "district": "浦东新区",
+   "category": "综合其他",
+   "topics": [],
+   "featured": false,
+   "featured_tag": "",
+   "admit": {
+    "level": "public",
+    "kind": "免费索票",
+    "summary": "免费，但要先在官网或公众号索票，现场凭票或身份证入场。",
+    "how": "官网或小程序免费索票，现场凭票或身份证入场",
+    "where": "展会官网",
+    "steps": "",
+    "deadline": "",
+    "fee": "",
+    "verified": false,
+    "channels": [
+     {
+      "name": "免费索票",
+      "who": "所有人",
+      "where": "展会官网",
+      "window": "开展前 1–2 个月开放索票",
+      "steps": "",
+      "note": "公众号也能索票；现场通常也可扫码登记，但排队较久",
+      "deadline": "",
+      "state": "",
+      "wechat": {
+       "name": "华夏家博会春季展",
+       "type": "公众号",
+       "verified": false
+      }
+     }
+    ],
+    "wechat": {
+     "name": "华夏家博会春季展",
+     "type": "公众号",
+     "verified": false
+    }
+   },
+   "halls": "",
+   "organizer": "上海华墨展览服务有限公司",
+   "official_type": "国内展",
+   "website": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=cdb71447-9b98-4f1b-85c1-9da454e93918",
+   "website_kind": "filing",
+   "kind": "展览排期",
+   "source": "GOV",
+   "status": "upcoming",
+   "first_seen": "2026-12-29"
+  },
+  {
    "id": "GOV-f6f6a08d4d",
    "name": "2027上海国际功能性纺织品(春夏)展览会",
    "start": "2027-03-08",
@@ -410,7 +340,185 @@
    "kind": "展览排期",
    "source": "GOV",
    "status": "upcoming",
-   "first_seen": "2026-12-16"
+   "first_seen": "2026-12-21"
+  },
+  {
+   "id": "GOV-c16f46e4d7",
+   "name": "2027上海国际城市礼物及名优商品展览会",
+   "start": "2027-03-08",
+   "end": "2027-03-10",
+   "venue": "上海新国际博览中心",
+   "venue_short": "新国际",
+   "district": "浦东新区",
+   "category": "建筑地产",
+   "topics": [],
+   "featured": false,
+   "featured_tag": "",
+   "admit": {
+    "level": "public",
+    "kind": "预登记免费",
+    "summary": "免费，提前实名预登记最省事；现场凭身份证原件入场。",
+    "how": "专业展惯例：提前在官网或公众号实名预登记可免费入场，现场凭身份证原件核验；未预登记可能需买现场票或无法入场",
+    "where": "微信公众号「上海国际城市礼物及名优商品展览会」",
+    "steps": "微信搜公众号「上海国际城市礼物及名优商品展览会」→ 关注 → 菜单「观众预登记」",
+    "deadline": "",
+    "fee": "",
+    "verified": false,
+    "channels": [
+     {
+      "name": "观众预登记",
+      "who": "行业观众 / 一般观众",
+      "where": "微信公众号「上海国际城市礼物及名优商品展览会」",
+      "window": "开展前 1–2 个月开放，开展前 1–3 天截止",
+      "steps": "",
+      "note": "预登记免费；逾期未登记可能需买现场票，热门展甚至会限流不让进",
+      "deadline": "",
+      "state": "",
+      "wechat": {
+       "name": "上海国际城市礼物及名优商品展览会",
+       "type": "公众号",
+       "verified": false
+      }
+     }
+    ],
+    "wechat": {
+     "name": "上海国际城市礼物及名优商品展览会",
+     "type": "公众号",
+     "verified": false
+    }
+   },
+   "halls": "",
+   "organizer": "上海德钛展览有限公司",
+   "official_type": "涉外经济技术展",
+   "website": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=f0a6e807-0697-4ffc-9d81-32ffedec4dcb",
+   "website_kind": "filing",
+   "kind": "展览排期",
+   "source": "GOV",
+   "status": "upcoming",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "GOV-2703336546",
+   "name": "2027上海国际日用百货（春季）博览会",
+   "start": "2027-03-08",
+   "end": "2027-03-10",
+   "venue": "上海新国际博览中心",
+   "venue_short": "新国际",
+   "district": "浦东新区",
+   "category": "综合其他",
+   "topics": [],
+   "featured": false,
+   "featured_tag": "",
+   "admit": {
+    "level": "public",
+    "kind": "预登记免费",
+    "summary": "免费，提前实名预登记最省事；现场凭身份证原件入场。",
+    "how": "专业展惯例：提前在官网或公众号实名预登记可免费入场，现场凭身份证原件核验；未预登记可能需买现场票或无法入场",
+    "where": "微信公众号「上海国际日用百货（春季）博览会」",
+    "steps": "微信搜公众号「上海国际日用百货（春季）博览会」→ 关注 → 菜单「观众预登记」",
+    "deadline": "",
+    "fee": "",
+    "verified": false,
+    "channels": [
+     {
+      "name": "观众预登记",
+      "who": "行业观众 / 一般观众",
+      "where": "微信公众号「上海国际日用百货（春季）博览会」",
+      "window": "开展前 1–2 个月开放，开展前 1–3 天截止",
+      "steps": "",
+      "note": "预登记免费；逾期未登记可能需买现场票，热门展甚至会限流不让进",
+      "deadline": "",
+      "state": "",
+      "wechat": {
+       "name": "上海国际日用百货（春季）博览会",
+       "type": "公众号",
+       "verified": false
+      }
+     }
+    ],
+    "wechat": {
+     "name": "上海国际日用百货（春季）博览会",
+     "type": "公众号",
+     "verified": false
+    }
+   },
+   "halls": "",
+   "organizer": "上海德钛展览有限公司",
+   "official_type": "涉外经济技术展",
+   "website": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=f5422248-1b1f-43d6-8a14-e35ad3f3e28f",
+   "website_kind": "filing",
+   "kind": "展览排期",
+   "source": "GOV",
+   "status": "upcoming",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "GOV-1c96bf14b5",
+   "name": "2027上海（国际）家居及时尚生活博览会",
+   "start": "2027-03-08",
+   "end": "2027-03-10",
+   "venue": "上海新国际博览中心",
+   "venue_short": "新国际",
+   "district": "浦东新区",
+   "category": "家居建材",
+   "topics": [
+    "家居建材",
+    "时尚纺织"
+   ],
+   "featured": false,
+   "featured_tag": "",
+   "admit": {
+    "level": "public",
+    "kind": "购票入场",
+    "summary": "面向大众售票，建议提前买，现场可能限流。",
+    "how": "面向大众，需购票入场；优先走主办方公众号购票，其次大麦、猫眼",
+    "where": "微信公众号「上海（国际）家居及时尚生活博览会」",
+    "steps": "微信搜公众号「上海（国际）家居及时尚生活博览会」→ 关注 → 菜单「购票」",
+    "deadline": "",
+    "fee": "",
+    "verified": false,
+    "channels": [
+     {
+      "name": "门票",
+      "who": "所有人",
+      "where": "微信公众号「上海（国际）家居及时尚生活博览会」",
+      "window": "开展前 1–2 个月开售",
+      "steps": "",
+      "note": "热门场次会提前售罄；也可在大麦、猫眼搜展会名比价",
+      "deadline": "",
+      "state": "",
+      "wechat": {
+       "name": "上海（国际）家居及时尚生活博览会",
+       "type": "公众号",
+       "verified": false
+      }
+     }
+    ],
+    "wechat": {
+     "name": "上海（国际）家居及时尚生活博览会",
+     "type": "公众号",
+     "verified": false
+    }
+   },
+   "halls": "",
+   "organizer": "上海德钛展览有限公司",
+   "official_type": "涉外经济技术展",
+   "website": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=58bf7e59-d922-4e41-8392-e3665f782bf8",
+   "website_kind": "filing",
+   "kind": "展览排期",
+   "source": "GOV",
+   "status": "upcoming",
+   "tickets": [
+    {
+     "name": "大麦",
+     "url": "https://search.damai.cn/search.htm?keyword=%E4%B8%8A%E6%B5%B7%EF%BC%88%E5%9B%BD%E9%99%85%EF%BC%89%E5%AE%B6%E5%B1%85%E5%8F%8A%E6%97%B6%E5%B0%9A%E7%94%9F"
+    },
+    {
+     "name": "活动行",
+     "url": "https://www.huodongxing.com/search?keyword=%E4%B8%8A%E6%B5%B7%EF%BC%88%E5%9B%BD%E9%99%85%EF%BC%89%E5%AE%B6%E5%B1%85%E5%8F%8A%E6%97%B6%E5%B0%9A%E7%94%9F"
+    }
+   ],
+   "first_seen": "2026-12-24"
   },
   {
    "id": "GOV-4c3b3e7964",
@@ -527,6 +635,61 @@
    "first_seen": "2026-11-25"
   },
   {
+   "id": "GOV-80d65aff13",
+   "name": "2027首届上海国际香氛、个护及家清护理用品展览会",
+   "start": "2027-03-08",
+   "end": "2027-03-10",
+   "venue": "上海新国际博览中心",
+   "venue_short": "新国际",
+   "district": "浦东新区",
+   "category": "医疗健康",
+   "topics": [],
+   "featured": false,
+   "featured_tag": "",
+   "admit": {
+    "level": "public",
+    "kind": "预登记免费",
+    "summary": "免费，提前实名预登记最省事；现场凭身份证原件入场。",
+    "how": "专业展惯例：提前在官网或公众号实名预登记可免费入场，现场凭身份证原件核验；未预登记可能需买现场票或无法入场",
+    "where": "微信公众号「首届上海国际香氛」",
+    "steps": "微信搜公众号「首届上海国际香氛」→ 关注 → 菜单「观众预登记」",
+    "deadline": "",
+    "fee": "",
+    "verified": false,
+    "channels": [
+     {
+      "name": "观众预登记",
+      "who": "行业观众 / 一般观众",
+      "where": "微信公众号「首届上海国际香氛」",
+      "window": "开展前 1–2 个月开放，开展前 1–3 天截止",
+      "steps": "",
+      "note": "预登记免费；逾期未登记可能需买现场票，热门展甚至会限流不让进",
+      "deadline": "",
+      "state": "",
+      "wechat": {
+       "name": "首届上海国际香氛",
+       "type": "公众号",
+       "verified": false
+      }
+     }
+    ],
+    "wechat": {
+     "name": "首届上海国际香氛",
+     "type": "公众号",
+     "verified": false
+    }
+   },
+   "halls": "",
+   "organizer": "上海德钛展览有限公司",
+   "official_type": "涉外经济技术展",
+   "website": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=a7817e10-69d2-4561-a971-30236fee42fb",
+   "website_kind": "filing",
+   "kind": "展览排期",
+   "source": "GOV",
+   "status": "upcoming",
+   "first_seen": "2026-12-24"
+  },
+  {
    "id": "GOV-e9a4f10730",
    "name": "2027年中国国际服装服饰博览会（春季）",
    "start": "2027-03-10",
@@ -582,6 +745,61 @@
    "source": "GOV",
    "status": "upcoming",
    "first_seen": "2026-11-25"
+  },
+  {
+   "id": "GOV-1e2b51c133",
+   "name": "2027第十四届上海健身康体休闲暨泳池SPA展览会",
+   "start": "2027-03-12",
+   "end": "2027-03-14",
+   "venue": "上海世博展览馆",
+   "venue_short": "世博展览馆",
+   "district": "浦东新区",
+   "category": "综合其他",
+   "topics": [],
+   "featured": false,
+   "featured_tag": "",
+   "admit": {
+    "level": "public",
+    "kind": "预登记免费",
+    "summary": "免费，提前实名预登记最省事；现场凭身份证原件入场。",
+    "how": "专业展惯例：提前在官网或公众号实名预登记可免费入场，现场凭身份证原件核验；未预登记可能需买现场票或无法入场",
+    "where": "微信公众号「上海健身康体休闲暨泳池SPA展览会」",
+    "steps": "微信搜公众号「上海健身康体休闲暨泳池SPA展览会」→ 关注 → 菜单「观众预登记」",
+    "deadline": "",
+    "fee": "",
+    "verified": false,
+    "channels": [
+     {
+      "name": "观众预登记",
+      "who": "行业观众 / 一般观众",
+      "where": "微信公众号「上海健身康体休闲暨泳池SPA展览会」",
+      "window": "开展前 1–2 个月开放，开展前 1–3 天截止",
+      "steps": "",
+      "note": "预登记免费；逾期未登记可能需买现场票，热门展甚至会限流不让进",
+      "deadline": "",
+      "state": "",
+      "wechat": {
+       "name": "上海健身康体休闲暨泳池SPA展览会",
+       "type": "公众号",
+       "verified": false
+      }
+     }
+    ],
+    "wechat": {
+     "name": "上海健身康体休闲暨泳池SPA展览会",
+     "type": "公众号",
+     "verified": false
+    }
+   },
+   "halls": "",
+   "organizer": "上海德纳展览服务有限公司",
+   "official_type": "涉外经济技术展",
+   "website": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=829cb79d-24e8-4c48-96e6-1419bed25c9d",
+   "website_kind": "filing",
+   "kind": "展览排期",
+   "source": "GOV",
+   "status": "upcoming",
+   "first_seen": "2026-12-23"
   },
   {
    "id": "GOV-2b941ebd59",
@@ -1482,6 +1700,61 @@
    "first_seen": "2026-11-25"
   },
   {
+   "id": "GOV-503247e4c3",
+   "name": "2027气味上海春季香水香氛精品展",
+   "start": "2027-04-01",
+   "end": "2027-04-04",
+   "venue": "上海西岸国际会展中心",
+   "venue_short": "上海西岸国际会展中心",
+   "district": "",
+   "category": "综合其他",
+   "topics": [],
+   "featured": false,
+   "featured_tag": "",
+   "admit": {
+    "level": "public",
+    "kind": "预登记免费",
+    "summary": "免费，提前实名预登记最省事；现场凭身份证原件入场。",
+    "how": "专业展惯例：提前在官网或公众号实名预登记可免费入场，现场凭身份证原件核验；未预登记可能需买现场票或无法入场",
+    "where": "微信公众号「气味上海春季香水香氛精品展」",
+    "steps": "微信搜公众号「气味上海春季香水香氛精品展」→ 关注 → 菜单「观众预登记」",
+    "deadline": "",
+    "fee": "",
+    "verified": false,
+    "channels": [
+     {
+      "name": "观众预登记",
+      "who": "行业观众 / 一般观众",
+      "where": "微信公众号「气味上海春季香水香氛精品展」",
+      "window": "开展前 1–2 个月开放，开展前 1–3 天截止",
+      "steps": "",
+      "note": "预登记免费；逾期未登记可能需买现场票，热门展甚至会限流不让进",
+      "deadline": "",
+      "state": "",
+      "wechat": {
+       "name": "气味上海春季香水香氛精品展",
+       "type": "公众号",
+       "verified": false
+      }
+     }
+    ],
+    "wechat": {
+     "name": "气味上海春季香水香氛精品展",
+     "type": "公众号",
+     "verified": false
+    }
+   },
+   "halls": "",
+   "organizer": "上海四季桂展览有限公司 法兰克福展览(深圳)有限公司",
+   "official_type": "涉外经济技术展",
+   "website": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=ff21bf66-45c3-41b0-8a4f-6c7312267935",
+   "website_kind": "filing",
+   "kind": "展览排期",
+   "source": "GOV",
+   "status": "upcoming",
+   "first_seen": "2026-12-26"
+  },
+  {
    "id": "GOV-ff06f0e532",
    "name": "2027集装箱多式联运亚洲展",
    "start": "2027-04-07",
@@ -1534,7 +1807,7 @@
    "kind": "展览排期",
    "source": "GOV",
    "status": "upcoming",
-   "first_seen": "2026-12-16"
+   "first_seen": "2026-12-21"
   },
   {
    "id": "GOV-f329c9b09b",
@@ -1589,7 +1862,7 @@
    "kind": "展览排期",
    "source": "GOV",
    "status": "upcoming",
-   "first_seen": "2026-12-15"
+   "first_seen": "2026-12-21"
   },
   {
    "id": "GOV-b02649bb44",
@@ -1981,6 +2254,173 @@
    "first_seen": "2026-11-25"
   },
   {
+   "id": "GOV-d6292ef9c5",
+   "name": "2027年上海国际医疗美容展览会",
+   "start": "2027-05-12",
+   "end": "2027-05-14",
+   "venue": "上海新国际博览中心",
+   "venue_short": "新国际",
+   "district": "浦东新区",
+   "category": "医疗健康",
+   "topics": [
+    "医疗健康"
+   ],
+   "featured": false,
+   "featured_tag": "",
+   "admit": {
+    "level": "public",
+    "kind": "预登记免费",
+    "summary": "免费，提前实名预登记最省事；现场凭身份证原件入场。",
+    "how": "专业展惯例：提前在官网或公众号实名预登记可免费入场，现场凭身份证原件核验；未预登记可能需买现场票或无法入场",
+    "where": "微信公众号「上海国际医疗美容展览会」",
+    "steps": "微信搜公众号「上海国际医疗美容展览会」→ 关注 → 菜单「观众预登记」",
+    "deadline": "",
+    "fee": "",
+    "verified": false,
+    "channels": [
+     {
+      "name": "观众预登记",
+      "who": "行业观众 / 一般观众",
+      "where": "微信公众号「上海国际医疗美容展览会」",
+      "window": "开展前 1–2 个月开放，开展前 1–3 天截止",
+      "steps": "",
+      "note": "预登记免费；逾期未登记可能需买现场票，热门展甚至会限流不让进",
+      "deadline": "",
+      "state": "",
+      "wechat": {
+       "name": "上海国际医疗美容展览会",
+       "type": "公众号",
+       "verified": false
+      }
+     }
+    ],
+    "wechat": {
+     "name": "上海国际医疗美容展览会",
+     "type": "公众号",
+     "verified": false
+    }
+   },
+   "halls": "",
+   "organizer": "上海百文会展有限公司",
+   "official_type": "涉外经济技术展",
+   "website": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=0b26f26f-d9ef-4cdd-832d-b172c81cffe6",
+   "website_kind": "filing",
+   "kind": "展览排期",
+   "source": "GOV",
+   "status": "upcoming",
+   "first_seen": "2026-12-23"
+  },
+  {
+   "id": "GOV-7451ff2075",
+   "name": "2027年上海国际美妆供应链博览会",
+   "start": "2027-05-12",
+   "end": "2027-05-14",
+   "venue": "上海新国际博览中心",
+   "venue_short": "新国际",
+   "district": "浦东新区",
+   "category": "消费零售",
+   "topics": [],
+   "featured": false,
+   "featured_tag": "",
+   "admit": {
+    "level": "public",
+    "kind": "预登记免费",
+    "summary": "免费，提前实名预登记最省事；现场凭身份证原件入场。",
+    "how": "专业展惯例：提前在官网或公众号实名预登记可免费入场，现场凭身份证原件核验；未预登记可能需买现场票或无法入场",
+    "where": "微信公众号「上海国际美妆供应链博览会」",
+    "steps": "微信搜公众号「上海国际美妆供应链博览会」→ 关注 → 菜单「观众预登记」",
+    "deadline": "",
+    "fee": "",
+    "verified": false,
+    "channels": [
+     {
+      "name": "观众预登记",
+      "who": "行业观众 / 一般观众",
+      "where": "微信公众号「上海国际美妆供应链博览会」",
+      "window": "开展前 1–2 个月开放，开展前 1–3 天截止",
+      "steps": "",
+      "note": "预登记免费；逾期未登记可能需买现场票，热门展甚至会限流不让进",
+      "deadline": "",
+      "state": "",
+      "wechat": {
+       "name": "上海国际美妆供应链博览会",
+       "type": "公众号",
+       "verified": false
+      }
+     }
+    ],
+    "wechat": {
+     "name": "上海国际美妆供应链博览会",
+     "type": "公众号",
+     "verified": false
+    }
+   },
+   "halls": "",
+   "organizer": "上海百文会展有限公司",
+   "official_type": "涉外经济技术展",
+   "website": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=5fe96997-63a3-4a85-8001-f3ee318e1097",
+   "website_kind": "filing",
+   "kind": "展览排期",
+   "source": "GOV",
+   "status": "upcoming",
+   "first_seen": "2026-12-23"
+  },
+  {
+   "id": "GOV-24e1d9ecac",
+   "name": "2027年上海国际美容美发用品展览会",
+   "start": "2027-05-12",
+   "end": "2027-05-14",
+   "venue": "上海新国际博览中心",
+   "venue_short": "新国际",
+   "district": "浦东新区",
+   "category": "综合其他",
+   "topics": [],
+   "featured": false,
+   "featured_tag": "",
+   "admit": {
+    "level": "public",
+    "kind": "预登记免费",
+    "summary": "免费，提前实名预登记最省事；现场凭身份证原件入场。",
+    "how": "专业展惯例：提前在官网或公众号实名预登记可免费入场，现场凭身份证原件核验；未预登记可能需买现场票或无法入场",
+    "where": "微信公众号「上海国际美容美发用品展览会」",
+    "steps": "微信搜公众号「上海国际美容美发用品展览会」→ 关注 → 菜单「观众预登记」",
+    "deadline": "",
+    "fee": "",
+    "verified": false,
+    "channels": [
+     {
+      "name": "观众预登记",
+      "who": "行业观众 / 一般观众",
+      "where": "微信公众号「上海国际美容美发用品展览会」",
+      "window": "开展前 1–2 个月开放，开展前 1–3 天截止",
+      "steps": "",
+      "note": "预登记免费；逾期未登记可能需买现场票，热门展甚至会限流不让进",
+      "deadline": "",
+      "state": "",
+      "wechat": {
+       "name": "上海国际美容美发用品展览会",
+       "type": "公众号",
+       "verified": false
+      }
+     }
+    ],
+    "wechat": {
+     "name": "上海国际美容美发用品展览会",
+     "type": "公众号",
+     "verified": false
+    }
+   },
+   "halls": "",
+   "organizer": "上海百文会展有限公司",
+   "official_type": "涉外经济技术展",
+   "website": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=d6677990-4d89-40a0-91ee-8463a484f361",
+   "website_kind": "filing",
+   "kind": "展览排期",
+   "source": "GOV",
+   "status": "upcoming",
+   "first_seen": "2026-12-23"
+  },
+  {
    "id": "GOV-719e13d5ef",
    "name": "2027西雅国际食品和饮料展览会（上海）",
    "start": "2027-05-18",
@@ -2036,6 +2476,61 @@
    "source": "GOV",
    "status": "upcoming",
    "first_seen": "2026-11-25"
+  },
+  {
+   "id": "GOV-79f41b0823",
+   "name": "2027上海国际旅游交易博览会",
+   "start": "2027-05-25",
+   "end": "2027-05-27",
+   "venue": "上海世博展览馆",
+   "venue_short": "世博展览馆",
+   "district": "浦东新区",
+   "category": "综合其他",
+   "topics": [],
+   "featured": false,
+   "featured_tag": "",
+   "admit": {
+    "level": "public",
+    "kind": "预登记免费",
+    "summary": "免费，提前实名预登记最省事；现场凭身份证原件入场。",
+    "how": "专业展惯例：提前在官网或公众号实名预登记可免费入场，现场凭身份证原件核验；未预登记可能需买现场票或无法入场",
+    "where": "微信公众号「上海国际旅游交易博览会」",
+    "steps": "微信搜公众号「上海国际旅游交易博览会」→ 关注 → 菜单「观众预登记」",
+    "deadline": "",
+    "fee": "",
+    "verified": false,
+    "channels": [
+     {
+      "name": "观众预登记",
+      "who": "行业观众 / 一般观众",
+      "where": "微信公众号「上海国际旅游交易博览会」",
+      "window": "开展前 1–2 个月开放，开展前 1–3 天截止",
+      "steps": "",
+      "note": "预登记免费；逾期未登记可能需买现场票，热门展甚至会限流不让进",
+      "deadline": "",
+      "state": "",
+      "wechat": {
+       "name": "上海国际旅游交易博览会",
+       "type": "公众号",
+       "verified": false
+      }
+     }
+    ],
+    "wechat": {
+     "name": "上海国际旅游交易博览会",
+     "type": "公众号",
+     "verified": false
+    }
+   },
+   "halls": "",
+   "organizer": "穆博展览（上海）有限公司",
+   "official_type": "涉外经济技术展",
+   "website": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=2f155d29-e8dd-48da-9a44-8a6aeba86f90",
+   "website_kind": "filing",
+   "kind": "展览排期",
+   "source": "GOV",
+   "status": "upcoming",
+   "first_seen": "2026-12-22"
   },
   {
    "id": "GOV-8ed83baa66",
@@ -3221,7 +3716,7 @@
    "kind": "展览排期",
    "source": "GOV",
    "status": "upcoming",
-   "first_seen": "2026-12-16"
+   "first_seen": "2026-12-21"
   },
   {
    "id": "GOV-aa5bfdf010",
@@ -3276,7 +3771,172 @@
    "kind": "展览排期",
    "source": "GOV",
    "status": "upcoming",
-   "first_seen": "2026-12-16"
+   "first_seen": "2026-12-21"
+  },
+  {
+   "id": "GOV-9a2a1e6472",
+   "name": "2027亚洲文旅产业博览会",
+   "start": "2027-07-07",
+   "end": "2027-07-09",
+   "venue": "上海新国际博览中心",
+   "venue_short": "新国际",
+   "district": "浦东新区",
+   "category": "综合其他",
+   "topics": [],
+   "featured": false,
+   "featured_tag": "",
+   "admit": {
+    "level": "public",
+    "kind": "预登记免费",
+    "summary": "免费，提前实名预登记最省事；现场凭身份证原件入场。",
+    "how": "专业展惯例：提前在官网或公众号实名预登记可免费入场，现场凭身份证原件核验；未预登记可能需买现场票或无法入场",
+    "where": "微信公众号「亚洲文旅产业博览会」",
+    "steps": "微信搜公众号「亚洲文旅产业博览会」→ 关注 → 菜单「观众预登记」",
+    "deadline": "",
+    "fee": "",
+    "verified": false,
+    "channels": [
+     {
+      "name": "观众预登记",
+      "who": "行业观众 / 一般观众",
+      "where": "微信公众号「亚洲文旅产业博览会」",
+      "window": "开展前 1–2 个月开放，开展前 1–3 天截止",
+      "steps": "",
+      "note": "预登记免费；逾期未登记可能需买现场票，热门展甚至会限流不让进",
+      "deadline": "",
+      "state": "",
+      "wechat": {
+       "name": "亚洲文旅产业博览会",
+       "type": "公众号",
+       "verified": false
+      }
+     }
+    ],
+    "wechat": {
+     "name": "亚洲文旅产业博览会",
+     "type": "公众号",
+     "verified": false
+    }
+   },
+   "halls": "",
+   "organizer": "寰域展览（上海）有限公司",
+   "official_type": "涉外经济技术展",
+   "website": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=d75fde4d-2732-4b2f-922b-554daf37914d",
+   "website_kind": "filing",
+   "kind": "展览排期",
+   "source": "GOV",
+   "status": "upcoming",
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "GOV-20cba1ea17",
+   "name": "2027第十一届上海国际旅游民宿产业博览会",
+   "start": "2027-07-07",
+   "end": "2027-07-09",
+   "venue": "上海新国际博览中心",
+   "venue_short": "新国际",
+   "district": "浦东新区",
+   "category": "综合其他",
+   "topics": [],
+   "featured": false,
+   "featured_tag": "",
+   "admit": {
+    "level": "public",
+    "kind": "预登记免费",
+    "summary": "免费，提前实名预登记最省事；现场凭身份证原件入场。",
+    "how": "专业展惯例：提前在官网或公众号实名预登记可免费入场，现场凭身份证原件核验；未预登记可能需买现场票或无法入场",
+    "where": "微信公众号「上海国际旅游民宿产业博览会」",
+    "steps": "微信搜公众号「上海国际旅游民宿产业博览会」→ 关注 → 菜单「观众预登记」",
+    "deadline": "",
+    "fee": "",
+    "verified": false,
+    "channels": [
+     {
+      "name": "观众预登记",
+      "who": "行业观众 / 一般观众",
+      "where": "微信公众号「上海国际旅游民宿产业博览会」",
+      "window": "开展前 1–2 个月开放，开展前 1–3 天截止",
+      "steps": "",
+      "note": "预登记免费；逾期未登记可能需买现场票，热门展甚至会限流不让进",
+      "deadline": "",
+      "state": "",
+      "wechat": {
+       "name": "上海国际旅游民宿产业博览会",
+       "type": "公众号",
+       "verified": false
+      }
+     }
+    ],
+    "wechat": {
+     "name": "上海国际旅游民宿产业博览会",
+     "type": "公众号",
+     "verified": false
+    }
+   },
+   "halls": "",
+   "organizer": "寰域展览（上海）有限公司",
+   "official_type": "涉外经济技术展",
+   "website": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=2d10f363-47ce-4f5a-a9be-f2adeeb14c15",
+   "website_kind": "filing",
+   "kind": "展览排期",
+   "source": "GOV",
+   "status": "upcoming",
+   "first_seen": "2026-12-29"
+  },
+  {
+   "id": "GOV-e09a846141",
+   "name": "2027第十届上海国际旅游景区装备及乐园博览会",
+   "start": "2027-07-07",
+   "end": "2027-07-09",
+   "venue": "上海新国际博览中心",
+   "venue_short": "新国际",
+   "district": "浦东新区",
+   "category": "综合其他",
+   "topics": [],
+   "featured": false,
+   "featured_tag": "",
+   "admit": {
+    "level": "public",
+    "kind": "预登记免费",
+    "summary": "免费，提前实名预登记最省事；现场凭身份证原件入场。",
+    "how": "专业展惯例：提前在官网或公众号实名预登记可免费入场，现场凭身份证原件核验；未预登记可能需买现场票或无法入场",
+    "where": "微信公众号「上海国际旅游景区装备及乐园博览会」",
+    "steps": "微信搜公众号「上海国际旅游景区装备及乐园博览会」→ 关注 → 菜单「观众预登记」",
+    "deadline": "",
+    "fee": "",
+    "verified": false,
+    "channels": [
+     {
+      "name": "观众预登记",
+      "who": "行业观众 / 一般观众",
+      "where": "微信公众号「上海国际旅游景区装备及乐园博览会」",
+      "window": "开展前 1–2 个月开放，开展前 1–3 天截止",
+      "steps": "",
+      "note": "预登记免费；逾期未登记可能需买现场票，热门展甚至会限流不让进",
+      "deadline": "",
+      "state": "",
+      "wechat": {
+       "name": "上海国际旅游景区装备及乐园博览会",
+       "type": "公众号",
+       "verified": false
+      }
+     }
+    ],
+    "wechat": {
+     "name": "上海国际旅游景区装备及乐园博览会",
+     "type": "公众号",
+     "verified": false
+    }
+   },
+   "halls": "",
+   "organizer": "寰域展览（上海）有限公司",
+   "official_type": "涉外经济技术展",
+   "website": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=b1aa66a8-675d-4c2d-a766-6d5c0f8f9f03",
+   "website_kind": "filing",
+   "kind": "展览排期",
+   "source": "GOV",
+   "status": "upcoming",
+   "first_seen": "2026-12-29"
   },
   {
    "id": "GOV-f4a365ebbd",
@@ -3331,7 +3991,7 @@
    "kind": "展览排期",
    "source": "GOV",
    "status": "upcoming",
-   "first_seen": "2026-12-16"
+   "first_seen": "2026-12-21"
   },
   {
    "id": "GOV-30b41f96cf",
@@ -3613,6 +4273,61 @@
    "first_seen": "2026-12-14"
   },
   {
+   "id": "GOV-f6e0e26c66",
+   "name": "第二十二届上海国际非织造材料展览会",
+   "start": "2027-11-17",
+   "end": "2027-11-19",
+   "venue": "上海世博展览馆",
+   "venue_short": "世博展览馆",
+   "district": "浦东新区",
+   "category": "综合其他",
+   "topics": [],
+   "featured": false,
+   "featured_tag": "",
+   "admit": {
+    "level": "public",
+    "kind": "预登记免费",
+    "summary": "免费，提前实名预登记最省事；现场凭身份证原件入场。",
+    "how": "专业展惯例：提前在官网或公众号实名预登记可免费入场，现场凭身份证原件核验；未预登记可能需买现场票或无法入场",
+    "where": "微信公众号「上海国际非织造材料展览会」",
+    "steps": "微信搜公众号「上海国际非织造材料展览会」→ 关注 → 菜单「观众预登记」",
+    "deadline": "",
+    "fee": "",
+    "verified": false,
+    "channels": [
+     {
+      "name": "观众预登记",
+      "who": "行业观众 / 一般观众",
+      "where": "微信公众号「上海国际非织造材料展览会」",
+      "window": "开展前 1–2 个月开放，开展前 1–3 天截止",
+      "steps": "",
+      "note": "预登记免费；逾期未登记可能需买现场票，热门展甚至会限流不让进",
+      "deadline": "",
+      "state": "",
+      "wechat": {
+       "name": "上海国际非织造材料展览会",
+       "type": "公众号",
+       "verified": false
+      }
+     }
+    ],
+    "wechat": {
+     "name": "上海国际非织造材料展览会",
+     "type": "公众号",
+     "verified": false
+    }
+   },
+   "halls": "",
+   "organizer": "英富曼企业管理（上海）有限公司 上海希达科技有限公司",
+   "official_type": "涉外经济技术展",
+   "website": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=fc76d1f5-e2ac-4672-ab52-b8bb116db0c4",
+   "website_kind": "filing",
+   "kind": "展览排期",
+   "source": "GOV",
+   "status": "upcoming",
+   "first_seen": "2026-12-24"
+  },
+  {
    "id": "GOV-f8769b99e8",
    "name": "2027上海国际智慧工程技术与装备展览会",
    "start": "2027-11-23",
@@ -3721,6 +4436,61 @@
    "source": "GOV",
    "status": "upcoming",
    "first_seen": "2026-11-25"
+  },
+  {
+   "id": "GOV-19484a5596",
+   "name": "2027第22届上海国际先进轨道交通技术展览会",
+   "start": "2027-12-15",
+   "end": "2027-12-17",
+   "venue": "上海新国际博览中心",
+   "venue_short": "新国际",
+   "district": "浦东新区",
+   "category": "汽车交通",
+   "topics": [],
+   "featured": false,
+   "featured_tag": "",
+   "admit": {
+    "level": "public",
+    "kind": "预登记免费",
+    "summary": "免费，提前实名预登记最省事；现场凭身份证原件入场。",
+    "how": "专业展惯例：提前在官网或公众号实名预登记可免费入场，现场凭身份证原件核验；未预登记可能需买现场票或无法入场",
+    "where": "微信公众号「上海国际先进轨道交通技术展览会」",
+    "steps": "微信搜公众号「上海国际先进轨道交通技术展览会」→ 关注 → 菜单「观众预登记」",
+    "deadline": "",
+    "fee": "",
+    "verified": false,
+    "channels": [
+     {
+      "name": "观众预登记",
+      "who": "行业观众 / 一般观众",
+      "where": "微信公众号「上海国际先进轨道交通技术展览会」",
+      "window": "开展前 1–2 个月开放，开展前 1–3 天截止",
+      "steps": "",
+      "note": "预登记免费；逾期未登记可能需买现场票，热门展甚至会限流不让进",
+      "deadline": "",
+      "state": "",
+      "wechat": {
+       "name": "上海国际先进轨道交通技术展览会",
+       "type": "公众号",
+       "verified": false
+      }
+     }
+    ],
+    "wechat": {
+     "name": "上海国际先进轨道交通技术展览会",
+     "type": "公众号",
+     "verified": false
+    }
+   },
+   "halls": "",
+   "organizer": "晟格会展（上海）有限公司",
+   "official_type": "涉外经济技术展",
+   "website": "https://expo.sww.sh.gov.cn/browser/search-entp-expo.jspx?code=51246708-a6b3-41c5-8fd2-5dd3285bb23a",
+   "website_kind": "filing",
+   "kind": "展览排期",
+   "source": "GOV",
+   "status": "upcoming",
+   "first_seen": "2026-12-22"
   }
  ]
 }

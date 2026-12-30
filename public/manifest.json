@@ -1,12 +1,12 @@
 {
- "version": "5477404359e6",
- "count": 83,
+ "version": "d54563bfc4d7",
+ "count": 93,
  "calendar_count": 10,
- "new_count": 4,
+ "new_count": 26,
  "updated": "2026-12-29 11:51:20",
- "generated_at": "2026-12-29 11:51:22",
- "latest_bytes": 148318,
- "latest_sha256": "8f367ba3d1cbb7d85ed3a208d80c24ef90ae676ae5e05a772475da0abf618103",
+ "generated_at": "2026-12-30 08:20:50",
+ "latest_bytes": 183177,
+ "latest_sha256": "02fe513cdc956e2aca3605ca5146171ac419a618a4f2ecc160584d4eb243238b",
  "endpoints": [
   "https://serra006.github.io/sh-expo/public",
   "https://cdn.jsdelivr.net/gh/serra006/sh-expo@main/public",
