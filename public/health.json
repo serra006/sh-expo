@@ -1,11 +1,11 @@
 {
  "ok": true,
- "checked_at": "2027-01-01 10:00:55",
- "version": "5dea873dc170",
+ "checked_at": "2027-01-02 10:07:06",
+ "version": "682494170b95",
  "count": 216,
  "calendar_count": 11,
- "new_count": 125,
- "removed_count": 11,
+ "new_count": 0,
+ "removed_count": 0,
  "expired_dropped": 0,
  "sources": {
   "GOV": 86,
